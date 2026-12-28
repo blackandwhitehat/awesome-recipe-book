@@ -16,7 +16,7 @@ const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 if (existsSync(join(root, 'public'))) cpSync(join(root, 'public'), dist, { recursive: true });
-for (const f of ['style.css', 'app.js']) cpSync(join(root, 'src', f), join(dist, f));
+for (const f of ['style.css', 'app.js', 'stove.js', 'stove-pattern.js']) cpSync(join(root, 'src', f), join(dist, f));
 for (const b of books) if (existsSync(join(root, 'books', b.dir, 'about'))) cpSync(join(root, 'books', b.dir, 'about'), join(dist, 'img', b.dir, 'about'), { recursive: true });
 
 // Every picture is published as /img/<book>/<recipe>/<name>.webp, at most 1600px wide.
@@ -57,11 +57,12 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..700&family=Special+Elite&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%239c1c26'/%3E%3Crect x='5' y='8' width='22' height='16' rx='1.5' fill='%23f4ecd8'/%3E%3Cpath d='M8 13h16M8 17h16M8 21h10' stroke='%238aa5c4' stroke-width='1'/%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body class="${cls}">
 <header class="top">
-  <a class="brand" href="/"><span class="brand-box" aria-hidden="true"></span><span>${esc(site.short_title)}</span></a>
+  <a class="brand" href="/"><img class="brand-logo" src="/logo.svg" alt="" width="40" height="36"><span>${esc(site.short_title)}</span></a>
   <nav>
     <a href="/recipes/">Recipes</a>
     <a href="/tags/">Tags</a>
@@ -114,6 +115,15 @@ const tileGrid = (list) => `<div class="tiles">${list.map(tile).join('\n')}</div
   </div>
   <div class="fan" aria-label="A few cards from the box">${fan}</div>
 </section>
+<section class="band band-stove" id="nanas-box">
+  <div class="stove-stage" data-stovebox role="button" tabindex="0" aria-pressed="false" aria-label="Nana's needlepoint recipe box, shaped like a stove. Press to lift the lid."></div>
+  <div class="stove-text">
+    <h2>The box itself</h2>
+    <p>Nana kept her recipes in a box she stitched herself: a little needlepoint stove, with four burners on the lid and two oven doors on the front. This one is charted from hers, stitch for stitch.</p>
+    <p class="stove-hint">Drag to turn it around. Tap it to lift the lid.</p>
+  </div>
+</section>
+<script type="module" src="/stove.js"></script>
 <section class="band" id="box">
   <h2>What's in the box</h2>
   <div class="dividers">${dividers}</div>
