@@ -245,7 +245,7 @@ ${part.steps.length ? `<ol class="steps">${part.steps.map((s) => `<li>${esc(s)}<
   const facts = [r.oven ? `<div><dt>Oven and time</dt><dd>${esc(r.oven)}</dd></div>` : '', r.time ? `<div><dt>Time</dt><dd>${esc(r.time)}</dd></div>` : '', r.yield ? `<div><dt>Makes</dt><dd>${esc(r.yield)}</dd></div>` : ''].join('');
   const tags = [`<a class="tag" href="/recipes/#${r.course}">${esc(courseName[r.course])}</a>`, ...r.cuisine.map((c) => `<a class="tag" href="${tagUrl('cuisine', c)}">${esc(cuisineName(c))}</a>`), ...r.mains.map((t) => `<a class="tag tag-ing" href="${tagUrl('ingredient', t)}">${esc(t)}</a>`), ...r.tags.map((t) => `<a class="tag" href="${tagUrl('tag', t)}">${esc(t)}</a>`)].join('');
   const pen = r.handwritten.length ? `<section class="pen"><h3>Written on the card by hand</h3><ul>${r.handwritten.map((a) => `<li><span class="pen-text">${esc(a.text)}</span><span class="pen-what">${esc(a.what)}</span></li>`).join('')}</ul></section>` : '';
-  const unsure = r.unsure.length ? `<section class="unsure"><h3>Hard to read on the card</h3><p>These words or amounts could not be read with certainty. Check them against the photograph before you cook.</p><ul>${r.unsure.map((u) => `<li><b>${esc(u.text)}</b> ${esc(u.why)}</li>`).join('')}</ul></section>` : '';
+  // Doubtful readings stay in the recipe file (unsure:) for the family to settle; they are not shown on the page.
   const listData = { id: r.id, title: r.title, url: r.url, items: r.ingredients.map((x) => ({ t: [x.qty, x.unit, x.item].filter(Boolean).join(' '), q: [x.qty, x.unit].filter(Boolean).join(' '), k: x.key, n: x.item })) };
   const ld = { '@context': 'https://schema.org', '@type': 'Recipe', name: r.title, author: r.from ? { '@type': 'Person', name: r.from } : undefined, recipeCategory: courseName[r.course], recipeCuisine: r.cuisine.map(cuisineName).join(', ') || undefined, keywords: [...r.mains, ...r.tags].join(', ') || undefined, recipeIngredient: r.ingredients.map((x) => [x.qty, x.unit, x.item].filter(Boolean).join(' ')), recipeInstructions: r.steps.map((s) => ({ '@type': 'HowToStep', text: s })), recipeYield: r.yield || undefined, image: abs(cover(r)) || undefined };
   const meta = [r.sourceKind, r.cards.length > 1 ? `${r.cards.length} sides` : '', r.year ? `dated ${r.year}` : '', r.publishedSource ? `from ${r.publishedSource}` : ''].filter(Boolean).join(' · ');
@@ -284,7 +284,6 @@ ${part.steps.length ? `<ol class="steps">${part.steps.map((s) => `<li>${esc(s)}<
       <p class="r-added" id="added" aria-live="polite"></p>
     </div>
     ${pen}
-    ${unsure}
     ${r.story ? `<section class="story"><h3>About this recipe</h3>${r.story.split(/\n{2,}/).map((p) => `<p>${esc(p)}</p>`).join('')}</section>` : ''}
     ${r.asWritten ? `<details class="verbatim"><summary>Exactly as written on the card</summary><pre>${esc(r.asWritten)}</pre></details>` : ''}
     <p class="fix"><a href="https://github.com/${site.repo}/edit/main/books/${r.book}/${r.file}" rel="noopener">Spot a mistake? Correct this recipe</a></p>
