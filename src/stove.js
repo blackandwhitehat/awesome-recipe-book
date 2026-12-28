@@ -49,7 +49,12 @@ function place(el, wSt, hSt, P, Uv, Vv) {
   el._n = n;
 }
 
+// The model's layout rules travel with the script, so it never depends on the page's stylesheet.
+const CSS = ".sb { position: relative; perspective: 1100px; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; outline-offset: 4px; border-radius: 8px; }\n.sb:active { cursor: grabbing; }\n.sb-fit { position: absolute; left: 50%; top: 57%; width: 0; height: 0; transform-style: preserve-3d; }\n.sb-stove, .sb-base, .sb-lid, .sb-cards { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }\n.sb-face, .sb-card, .sb-ground { position: absolute; left: 0; top: 0; transform-origin: 0 0; }\n.sb-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }\n.sb-ground { background: radial-gradient(closest-side, rgba(0,0,0,.5), rgba(0,0,0,.28) 55%, transparent); pointer-events: none; }\n.sb-card { background-color: #fbf6e6; background-image: linear-gradient(transparent 0 21px, #d98c8c 21px 22px, transparent 22px), repeating-linear-gradient(transparent 0 13px, #9db7d5 13px 14px); border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }\n.sb-card span { display: block; padding: 4px 8px 0; font-family: 'Special Elite', monospace; font-size: 11px; color: #26211c; white-space: nowrap; }";
+function styles() { if (document.getElementById('sb-css')) return; const el = document.createElement('style'); el.id = 'sb-css'; el.textContent = CSS; document.head.appendChild(el); }
+
 export function mount(host) {
+  styles();
   const P = panels(), F = faces(), { BW, BD, BH, LW, LD, LS, HS } = SIZE;
   host.classList.add('sb');
   host.innerHTML = '<div class="sb-fit"><div class="sb-stove"><div class="sb-ground"></div><div class="sb-base"></div><div class="sb-cards"></div><div class="sb-lid"></div></div></div>';

@@ -1,5 +1,6 @@
 // Builds the static site into dist/ from books/*/recipes/*/recipe.md and the
 // pictures that sit beside each one.
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import sharp from 'sharp';
@@ -16,7 +17,15 @@ const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
 rmSync(dist, { recursive: true, force: true });
 mkdirSync(dist, { recursive: true });
 if (existsSync(join(root, 'public'))) cpSync(join(root, 'public'), dist, { recursive: true });
-for (const f of ['style.css', 'app.js', 'stove.js', 'stove-pattern.js']) cpSync(join(root, 'src', f), join(dist, f));
+// Assets are linked with a content hash so a phone never pairs new pages with an old cached file.
+const assetV = {};
+for (const f of ['style.css', 'app.js', 'stove.js', 'stove-pattern.js']) {
+  let text = readFileSync(join(root, 'src', f), 'utf8');
+  if (f === 'stove.js') text = text.replace("'./stove-pattern.js'", `'./stove-pattern.js?v=${assetV['stove-pattern.js'] || createHash('sha1').update(readFileSync(join(root, 'src', 'stove-pattern.js'))).digest('hex').slice(0, 10)}'`);
+  assetV[f] = createHash('sha1').update(text).digest('hex').slice(0, 10);
+  writeFileSync(join(dist, f), text);
+}
+const asset = (f) => `/${f}?v=${assetV[f]}`;
 for (const b of books) if (existsSync(join(root, 'books', b.dir, 'about'))) cpSync(join(root, 'books', b.dir, 'about'), join(dist, 'img', b.dir, 'about'), { recursive: true });
 
 // Every picture is published as /img/<book>/<recipe>/<name>.webp, at most 1600px wide.
@@ -56,7 +65,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}">` : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..700&family=Special+Elite&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="${asset('style.css')}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
@@ -76,7 +85,7 @@ ${body}
   <p class="foot-line">${esc(site.tagline)}</p>
   <p class="foot-small">${plural(recipes.length, 'recipe')} in ${plural(books.length, 'book')}. Every recipe is a plain text file in <a href="https://github.com/${site.repo}">a public folder</a> that anyone can read, correct or add to. <a href="/contribute/">Add your family's</a>.</p>
 </footer>
-<script src="/app.js" defer></script>
+<script src="${asset('app.js')}" defer></script>
 </body>
 </html>`;
 }
@@ -123,7 +132,7 @@ const tileGrid = (list) => `<div class="tiles">${list.map(tile).join('\n')}</div
     <p class="stove-hint">Drag to turn it around. Tap it to lift the lid.</p>
   </div>
 </section>
-<script type="module" src="/stove.js"></script>
+<script type="module" src="${asset('stove.js')}"></script>
 <section class="band" id="box">
   <h2>What's in the box</h2>
   <div class="dividers">${dividers}</div>

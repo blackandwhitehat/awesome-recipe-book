@@ -264,13 +264,4 @@ html, body { overflow-x: hidden; }
 .stove-text p { max-width: 30em; color: #e6dcc8; margin: 0 0 14px; }
 .stove-text .stove-hint { font-family: var(--type); font-size: .86rem; color: var(--gold); }
 .stove-stage { height: clamp(280px, 36vw, 440px); }
-.sb { position: relative; perspective: 1100px; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; outline-offset: 4px; border-radius: 8px; }
-.sb:active { cursor: grabbing; }
-.sb-fit { position: absolute; left: 50%; top: 57%; width: 0; height: 0; transform-style: preserve-3d; }
-.sb-stove, .sb-base, .sb-lid, .sb-cards { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
-.sb-face, .sb-card, .sb-ground { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
-.sb-face { backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-.sb-ground { background: radial-gradient(closest-side, rgba(0,0,0,.5), rgba(0,0,0,.28) 55%, transparent); pointer-events: none; }
-.sb-card { background-color: #fbf6e6; background-image: linear-gradient(transparent 0 21px, #d98c8c 21px 22px, transparent 22px), repeating-linear-gradient(transparent 0 13px, #9db7d5 13px 14px); border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); }
-.sb-card span { display: block; padding: 4px 8px 0; font-family: var(--type); font-size: 11px; color: var(--ink); white-space: nowrap; }
 @media (max-width: 760px) { .band-stove { grid-template-columns: 1fr; } .stove-stage { height: 300px; } }
