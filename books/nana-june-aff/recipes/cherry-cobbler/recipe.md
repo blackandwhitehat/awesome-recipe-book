@@ -39,8 +39,6 @@ handwritten:
 unsure:
   - {text: "Sour red cherries", why: "the first word of the clipping is damaged (torn corner); only 'ur' is printed clearly and a handwritten letter is added over it; read as 'Sour'"}
   - {text: "add water to make", why: "the word read as 'water' is loosely written"}
-  - {text: "knead lightly ½ min.", why: "the fraction is at the line end and small; read as ½"}
-  - {text: "+ butter", why: "word is loosely written; read as 'butter' (the front lists butter or margarine)"}
 as_written: |2
   [front]
   Cherry
@@ -70,7 +68,7 @@ as_written: |2
   in juice -
   Sift flour - add sugar, salt, b. powder - cut
   in shortening - add milk mix until flour is
-  moistened. Turn dough out knead lightly ½
+  moistened. Turn dough out knead litely ½
   min. - (until smooth) Pat dough over cherries
   Bake until brown
 ---

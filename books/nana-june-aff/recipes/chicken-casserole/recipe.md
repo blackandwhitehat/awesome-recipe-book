@@ -26,13 +26,9 @@ steps:
   - "(continued from p246: add rest of) noodles - sprinkle with cheese + bread crumbs."
   - "Bake 1 hr in 350 oven."
 unsure:
-  - {text: "evap milk", why: "the word before 'milk' is a cramped scrawl; 'evap' (evaporated) is the best reading"}
-  - {text: "1 C. / 1 C", why: "the unit on the two soup lines is a capital C, which could mean cup or can; the other lines spell out 'can'"}
-  - {text: "sm", why: "the size abbreviation on the can lines is read as 'sm' (small); the first letter is written like a looped 's'"}
-  - {text: "Jeanette", why: "name on the 'Recipe from' line; the middle letters are loosely formed, could be spelled Jeannette or Jeanette"}
-  - {text: "Casserole", why: "the title's second word is loosely written and may be misspelled on the card (e.g. 'Cassirole')"}
-  - {text: "bread Crumbs", why: "'bread' is squeezed at the right edge and 'Crumbs' is loosely written; reading fits the context"}
-  - {text: "1 hr", why: "the '1' is a single short stroke directly after 'Bake'; read as 1 hr"}
+  - {text: "1 C. / 1 C", why: "the unit on the two soup lines is a capital C (the first with a period), which could mean cup or can; every other line spells out 'can'. The original does not settle it."}
+  - {text: "evap milk", why: "'evap' (evaporated) is the only sensible reading"}
+  - {text: "Casserole", why: "the title's second word is clearly meant as Casserole but the middle letters are loose and it may be spelled with one s on the card"}
 as_written: |2
   [front]
   Here's what's cookin'  Chicken Casserole

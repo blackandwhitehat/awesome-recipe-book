@@ -17,10 +17,6 @@ steps:
   - "Pour in pie shell."
   - "Bake in hot oven (450) 20 min."
   - "Then decrease heat to 350° + bake 15 min longer."
-unsure:
-  - {text: "(450)", why: "the first digit is an open-topped 4 and could be mistaken for a 'u'; 450 fits 'hot oven' and the later drop to 350"}
-  - {text: "3 C milk scalded", why: "'3' is clear; 'milk scalded' is loosely written but the reading fits the method"}
-  - {text: "20 min", why: "the '2' is written with a loop; read as 20"}
 as_written: |2
         Coconut Custard Pie
   3 eggs slightly beaten

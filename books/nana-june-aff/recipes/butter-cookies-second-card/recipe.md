@@ -19,11 +19,9 @@ steps:
   - "Add vanilla."
   - "Bake 450° 6 minutes."
 unsure:
-  - {text: "⅔ c sugar", why: "the numerator has been written over heavily; best reading is 2 over 3 (⅔), but the top figure is not clean"}
-  - {text: "Bake 450° 6 minutes", why: "450° is a hot oven for butter cookies so worth confirming"}
-  - {text: "⅛ tsp salt", why: "the denominator is small; read as 8"}
-  - {text: "1 egg", why: "the word is smeared with a greenish stain; read as 'egg' (the method says 'add egg')"}
-  - {text: "[struck out: Ice]", why: "a short crossed-out word before the title, probably 'Ice' (as in Ice Box); not part of the title"}
+  - {text: "⅔ c sugar", why: "the denominator is a clear 3; the numerator is heavily inked or written over and reads as 2 (⅔), but ⅓ cannot be fully ruled out"}
+  - {text: "1 egg", why: "the word is smeared by a greenish stain and there are stray ink marks after it; read as 'egg' (the method says 'add egg')"}
+  - {text: "[struck out: Ice]", why: "a short crossed-out word before the title; the first letter is a looped capital and the rest is under the strike, probably 'Ice'; not part of the title"}
 as_written: |2
           [struck out: Ice]  Butter Cookies
 

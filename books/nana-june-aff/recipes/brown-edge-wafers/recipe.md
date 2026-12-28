@@ -18,11 +18,9 @@ steps:
   - "Place about 4\" apart when baking."
   - "Makes about 30 brown edge wafers."
 unsure:
-  - {text: "Brown Edge Wafer", why: "title is written over the printed line under glare; the last word may be 'Wafer' or 'Wafers' (the last line of the card says 'brown edge wafers')"}
-  - {text: "½ cup (¼ lb", why: "the mark between 'cup' and '¼' looks like an opening bracket (½ cup = ¼ lb butter) but could be '+'; no closing bracket"}
-  - {text: "at 350°", why: "the middle digit is cramped; read as 350"}
-  - {text: "brown edge wafers", why: "last line is under a crease and glare in the sleeve; read from the title and visible letter shapes"}
-  - {text: "Drop by ½ tsp", why: "read as ½ tsp; the fraction is small"}
+  - {text: "½ cup (¼ lb", why: "the mark between 'cup' and '¼' is a curved stroke with a small cross bar: read as an opening bracket (½ cup = ¼ lb butter) but it could be '+'; no closing bracket"}
+  - {text: "at 350°", why: "the 3 and 0 are clear; the middle digit is an oddly formed 5 with a detached top bar; read as 350"}
+  - {text: "brown edge wafers", why: "last line is under a crease and glare in the sleeve even on the original: 'brown edge' is legible, the last word is mostly hidden and is read as 'wafers' from its visible start and the title"}
 as_written: |2
   Here's what's cookin'  Brown Edge Wafer      Serves
   Recipe from the kitchen of

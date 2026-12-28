@@ -25,12 +25,9 @@ steps:
   - "(Slightly grease cans, then lightly dust with flour.)"
   - "Bake at 350° for 1 hour."
 unsure:
-  - {text: "Susan Gordon", why: "the 'Recipe from' line is in very faint pencil or ink; first name looks like Susan, surname is a guess (Gordon / Gorden / Jordan)"}
-  - {text: "1 t nutmeg", why: "faint; the quantity is read as 1 t but the stroke before 't' is light"}
-  - {text: "1½ t salt", why: "the ½ is small and raised; read as 1½"}
-  - {text: "2 t baking soda", why: "faint; the leading digit is read as 2"}
-  - {text: "2 1 lb coffee cans", why: "the start of this line is faint and crowded; it may be '2 1 lb', '2 lb' or '3 1 lb' coffee cans"}
-  - {text: "Pour into", why: "end of the line is very faint; read from context"}
+  - {text: "Susan Gordon", why: "second pass: 'Susan' is clear; the surname is faint and reads G-o-r-d-o-n, with the capital the least certain letter (Gordon best, Gorden or Jordan possible)"}
+  - {text: "2 1 lb coffee cans", why: "still doubtful at full resolution: the first numeral is faint and smudged and could be 2 or 3, followed by '1 lb'. Best reading '2 1 lb coffee cans'; '3 1 lb coffee cans' is possible, and this much batter filled only 2/3 full would more likely need three cans"}
+  - {text: "(Add re-", why: "a large curved stroke before 'Add' looks like an opening bracket with no clear closing bracket; it may be a stray mark"}
   - {text: "lightly dust = flour", why: "the mark before 'flour' looks like '=' or a w/ abbreviation, meaning 'with'"}
 as_written: |2
   What's cookin?  Pumpkin Bread
@@ -41,7 +38,7 @@ as_written: |2
             1 c oil             2 t baking soda
             4 lg eggs           3 c flour
                     Nuts (Optional)
-  Beat together first 5 ingredients. Add re-
+  Beat together first 5 ingredients. (Add re-
   maining 5 ingredients and mix well. Pour into
   2 1 lb coffee cans - 2/3 full (each can)
   (Slightly grease cans, then lightly dust = flour

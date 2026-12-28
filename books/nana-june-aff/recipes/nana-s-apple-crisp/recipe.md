@@ -22,18 +22,17 @@ steps:
   - "Bake in oven 425 for ½ hour."
   - "Lemon juice is optional."
 unsure:
-  - {text: "until crumbs", why: "last word runs into the glare at the card edge; could be 'crumbs' or 'crumbly'"}
-  - {text: "4 - 5 apples", why: "the first digit is loosely written; read as 4"}
-  - {text: "425", why: "the last digit has a long top stroke;"}
+  - {text: "4 - 5 apples", why: "the 5 is clear; the first digit is a loose open-topped figure with a short stroke at the upper left, read as 4 (the same open form as the 4 in '¾' and '¼'); a 7 is unlikely for '7 - 5'"}
+  - {text: "optinal", why: "the last word looks spelled 'optinal' (no separate o before the n); it means optional"}
 as_written: |2
             Apple Crisp   (Nana)
 
    1 C sugar  ¾ c Flour      } mix well
    1 stick of oleo + cinnamon } until crumbs
   cut about 4 - 5 apples in slices
-  put in baking dish  pour ¼ c water and
+  put in baking dish  pour ¼ c water an
     a little lemon juice over apples
     cover with crumbs  Bake in oven 425
      For ½ hour
-  lemon juice is optional
+  lemon juice is optinal
 ---

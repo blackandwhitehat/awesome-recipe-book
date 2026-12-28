@@ -21,8 +21,7 @@ steps:
   - "Put 1 slice bread over each cup + add cheese."
   - "Put in oven at 350, 2-3 min."
 unsure:
-  - {text: "sherry", why: "the word after 'add onions +' looks like 'shiny' or 'sherry'; read as sherry from context, but it is not certain and no amount is given"}
-  - {text: "2-3 min", why: "last word trails off at the card edge; read as 'min'"}
+  - {text: "sherry", why: "the word after 'add onions +' is s-h, three small wobbly letters, then y; Sherry is the best fit for onion soup, but it is not certain and no amount is given"}
 as_written: |2
   Here's what's cookin'  Onion Soup
   Recipe from:                         Serves:

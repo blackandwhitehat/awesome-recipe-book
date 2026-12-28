@@ -22,9 +22,7 @@ steps:
   - "Sprinkle with ½ c shredded cheese."
   - "Bake 350° until hot + bubbly."
 unsure:
-  - {text: "½ c onion diced", why: "the last word runs into glare at the right edge; read as 'diced'"}
-  - {text: "1 ½ c water", why: "the '1' and the '½' are written slightly apart; read as 1½ cups"}
-  - {text: "6 slices bacon", why: "the word after 6 is a scrawl read as 'slices'"}
+  - {text: "1 ½ c water", why: "the tail of the slash from the '¼' on the line above runs into the numerator of the '½'; read as 1 then ½, so 1½ cups"}
 as_written: |2
      String bean Casserole
   Cook + drain 1 lb string beans

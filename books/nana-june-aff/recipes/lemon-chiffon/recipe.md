@@ -24,15 +24,13 @@ steps:
   - "Chill until set (30 min)."
   - "Garnish with topping + thin lemon slices if desired."
 unsure:
-  - {text: "1 con. (4 oz) cool whip", why: "'con.' (container) and the '4' are quick strokes; read as 4 oz"}
-  - {text: "2 TB sugar", why: "the '2' is clear but the T of 'TB' is overwritten by the descender from the line above"}
-  - {text: "1- ½ c topping", why: "written '1- ½ c'; read as 1½ cups of topping, but it could be meant as '1 to ½ cup'. A 4 oz container of whipped topping holds about 1¾ cups, so 1½ cups blended in with some left for garnish is consistent"}
-  - {text: "makes 4 cups", why: "the digit is small and in glare at the right edge; read as 4"}
+  - {text: "lem jello", why: "the flavour word on the first line is shortened to about three letters, 'lem'; it is lemon (title and the other lines spell it out)"}
+  - {text: "1- ½ c topping", why: "confirmed on the original as written: '1', a short dash, then '½ c'. Read as 1½ cups of topping, but the dash means it could be meant as '1 to ½ cup'. A 4 oz container of whipped topping holds about 1¾ cups, so 1½ cups blended in with some left for garnish is consistent"}
 as_written: |2
   [front]
   Here's what's cookin'  Lemon Chiffon
   Recipe from:                         Serves:
-   1 pkg (3 oz) lemon jello
+   1 pkg (3 oz) lem jello
    2 TB sugar
    1 TB lemon juice
    1 tsp grated lemon rind

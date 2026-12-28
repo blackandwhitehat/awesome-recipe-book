@@ -13,9 +13,9 @@ ingredients:
 steps:
   - "Mix together and chill."
 unsure:
-  - {text: "Marty Bell", why: "the name on the 'Recipe from' line is a quick scrawl; read as 'Marty Bell', the surname could be 'Bill' or similar"}
-  - {text: "rasp", why: "small insertion above 'red jello', partly over a stain; read as 'rasp' for raspberry"}
-  - {text: "mix together an chill", why: "the middle of the line is cramped; read as 'mix together' with a small 'an' (and) before 'chill'"}
+  - {text: "Marty Bell", why: "the B is written over or retraced, so 'Bill' cannot be fully ruled out"}
+  - {text: "rasp", why: "small insertion squeezed above the line between 'red' and 'jello', next to a brown stain; still only a scrawl at full resolution, read as 'rasp' for raspberry"}
+  - {text: "mix together an chill", why: "'together' is a cramped scrawl; the small raised 'an' (and) before 'chill' is clear"}
 as_written: |2
   Here's what's cookin'  Cranberry mold
   Recipe from:  Marty Bell                 Serves:

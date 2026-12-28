@@ -14,10 +14,8 @@ ingredients:
   - {item: "anise flavor"}
 steps: []
 unsure:
-  - {text: "Pizzelles", why: "title is a loose cursive scrawl;"}
-  - {text: "1½ c flour", why: "reads as 1 with a small tick above it, then /2; best reading 1½ c. This is a low amount of flour for 6 eggs, so worth checking against the card"}
-  - {text: "1 tsp van.", why: "last word is small and abbreviated; read as 'van.' (vanilla)"}
-  - {text: "1 TB anise seed", why: "'seed' is loosely written (looks like 'Reed'); read as seed from context"}
+  - {text: "Pizzelles", why: "the title letters look like 'Pissilles'; it is this writer's spelling or scrawl of Pizzelles, which the ingredients confirm"}
+  - {text: "1½ c flour", why: "at full resolution: a short raised stroke, then a tiny tick at the top of the slash, then /2. Best reading is 1 followed by ½ (1½ c), but the first stroke is shorter than the writer's other 1s and the tick sits next to a brown speck, so plain ½ c cannot be ruled out."}
 as_written: |2
               Pizzelles
 

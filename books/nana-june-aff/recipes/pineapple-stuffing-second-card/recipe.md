@@ -16,9 +16,6 @@ steps:
   - "Add eggs one at a time, beat well."
   - "Fold in pineapple and bread (cut in pieces) in mixture."
   - "Bake 350, 45 min to 1 hour."
-unsure:
-  - {text: "350", why: "the oven temperature sits on a brown stain;"}
-  - {text: "an bread", why: "a small 'an' (for 'and') is squeezed in above the line between 'pineapple' and 'bread'"}
 as_written: |2
           Pineapple Stuffing
   1 c sugar        5-6 slices bread

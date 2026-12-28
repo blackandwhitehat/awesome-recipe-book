@@ -20,9 +20,7 @@ steps:
   - "Spread 6 oz choc chips on top, let melt, then spread out."
   - "Sprinkle with ground nuts."
 unsure:
-  - {text: "¼ lb butter", why: "the denominator is written like a 4 with an open top and the unit is a cramped 'lb'; read as ¼ lb"}
-  - {text: "10-12 min", why: "second number read as 12; could be 17, 12 far more likely"}
-  - {text: "spread 6 oz choc chips", why: "'6 oz' is small; read as 6 oz"}
+  - {text: "¼ lb butter", why: "on the original the fraction reads 1 over an open-topped 4 (clearly different from the 2 in '½ c sugar' below it) and the unit is a cramped 'lb'; read as ¼ lb"}
 as_written: |2
             Waverly Crackers (cookies)
        9 x 13 pan lined with foil

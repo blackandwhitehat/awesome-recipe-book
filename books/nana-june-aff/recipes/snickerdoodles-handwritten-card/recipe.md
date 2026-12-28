@@ -24,8 +24,7 @@ steps:
   - "Put cherry on top."
   - "Bake 10 min, 350°."
 unsure:
-  - {text: "Bake 10 min", why: "the second digit is a small open loop; read as 10"}
-  - {text: "put cherry on top", why: "read as 'cherry'; loosely written"}
+  - {text: "Bake 10 min", why: "the second digit is a small, slightly open loop; read as 10"}
 as_written: |2
               Snicker Doodles
   Mix

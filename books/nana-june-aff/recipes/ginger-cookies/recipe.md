@@ -25,10 +25,8 @@ steps:
   - "Bake 350°."
   - "Sprinkle with powdered sugar."
 unsure:
-  - {text: "Roberta", why: "the name on the 'kitchen of' line is faint, quickly written cursive; Roberta is the best reading"}
-  - {text: "2 tsp b. soda", why: "the numeral is a looped cursive 2; fairly confident, could conceivably be another digit"}
-  - {text: "add sm amt at time", why: "cramped cursive; read as 'add sm amt at time', taken to apply to the dry ingredients listed below it"}
-  - {text: "1/4 C molasses", why: "the fraction's numerator is a light stroke; read as 1/4"}
+  - {text: "Roberta", why: "second pass: the letters read R-o-b-e-r-t-a with a crossed t and Roberta is a confident reading, but the capital is a quick open stroke so a small doubt remains"}
+  - {text: "2 tsp b. soda", why: "second pass: the numeral is a looped cursive 2 (the same writer makes the same looped 2 on other cards); it is a different shape from the plain 2 in '2 C sifted flour' on this card, so a small doubt remains"}
   - {text: "very small balls", why: "cursive; 'balls' could be read 'ball'"}
 as_written: |2
   Here's what's cookin'  Ginger Cookies      Serves

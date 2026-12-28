@@ -20,7 +20,7 @@ steps:
   - "Add 1 can cream (or crushed) corn, mix well."
   - "Bake 45 min, 375 oven."
 unsure:
-  - {text: "or crushed", why: "small insertion written above 'cream corn'; the first word is overwritten and the second is cramped, read as 'or crushed'"}
+  - {text: "or crushed", why: "small insertion written above 'cream corn';"}
 as_written: |2
             CORN PUDDING
   ¼ c Flour    ¼ c sugar

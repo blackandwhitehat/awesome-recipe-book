@@ -21,8 +21,7 @@ steps:
   - "Add pineapple; add some nuts and a few cherries, chopped."
   - "Blend it thru thickened jello and pour into mold."
 unsure:
-  - {text: "1 sm can crushed pineapple", why: "'sm' is written quickly;"}
-  - {text: "makes 2 molds", why: "last three words are faint, smudged pencil in glare; the middle mark could be '2' or 'a', so it may read 'makes a mold'"}
+  - {text: "makes 2 molds", why: "smudged pencil at the bottom right. On the original the middle mark is small, darker and looks retraced, with a hooked top and a flat base like a 2 rather than the round 'a' of this hand, and the last word ends in a tall d plus a tail (molds); 'makes a mold' is not fully ruled out"}
   - {text: "add cream cheese & blend", why: "the first words follow on from 'Make dream whip accord to directions' on the front, so the cream cheese is presumably added to the dream whip; the card does not say so outright"}
 as_written: |2
   [front]

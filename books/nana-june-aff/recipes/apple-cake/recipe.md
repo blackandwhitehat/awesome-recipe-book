@@ -22,8 +22,7 @@ steps:
   - "Add 2 tsp vanilla, 1 C. chopped pecan, 4 C chopped or diced apples."
   - "Bake 1 hr in greased bundt pan (350)."
 unsure:
-  - {text: "(Melba)", why: "the name in parentheses after the title is hard to read; the first letter could be M or H (Melba / Helba / Hebba); Melba is the best reading"}
-  - {text: "greased bundt pan", why: "words are cramped;"}
+  - {text: "(Melba)", why: "still not certain at full resolution: a capital made of an upright and a loop (M, H or K), then a low letter, two tall letters, and a final a. Melba is the best fit; Hebba or Helba cannot be ruled out"}
 as_written: |2
               Apple Cake (Melba)
     2 eggs      ½ C oil  }

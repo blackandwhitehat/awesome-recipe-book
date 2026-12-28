@@ -15,7 +15,7 @@ steps:
   - "Add vanilla."
   - "Chill."
 unsure:
-  - {text: "CONFECTIONERS", why: "in the ingredient line the end of the word is under a dark smudge; read as CONFECTIONERS, which is written clearly in the method"}
+  - {text: "CONFECTIONERS", why: "in the ingredient line the last letters of the word are under a dark smudge (CONFECTIONE is visible); the word is written out clearly in the method"}
 as_written: |2
   HARD SAUCE
    ½ C. SOFT BUTTER

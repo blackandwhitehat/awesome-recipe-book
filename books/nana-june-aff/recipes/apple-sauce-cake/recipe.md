@@ -34,19 +34,15 @@ steps:
   - "Cool 10 min - turn out."
   - "Mix 10 x sugar with lemon juice & rind - drizzle over top of cake."
 unsure:
-  - {text: "Apple Sauce Cake", why: "the title is very faint pencil under glare; read as 'Apple Sauce Cake', consistent with the 2 C apple sauce in the list"}
-  - {text: "2 3/4 C flour", why: "faint pencil; read as 2 3/4, the whole number 2 is light"}
-  - {text: "1 tsp b. powder", why: "the 'tsp' is overwritten or smudged; could be 'tbsp' but tsp is the best reading"}
-  - {text: "1 tsp ground cloves", why: "faint; the quantity reads 1 tsp, which is a lot of cloves, so check"}
-  - {text: "1/4 tsp ground ginger", why: "read as 1/4; pencil is thick here"}
-  - {text: "1 - 2 Tb lemon juice - 1 Tsp grated rind", why: "last line is faint and close to the card edge; read as 1 to 2 Tb lemon juice and 1 tsp grated rind"}
-  - {text: "1 C raisins", why: "the word is a cursive scrawl; read as raisins from the method on the back"}
-  - {text: "Bake in 350° for hr.", why: "the temperature reads 350°; the number of hours is missing or illegible at the end of the line / start of the next ('for' then 'hr.'). Probably 1 hr but it cannot be seen"}
-  - {text: "eggs 1 at a time", why: "the method adds eggs but neither side of the card gives the number of eggs"}
-  - {text: "salt & spices & sift", why: "faint pencil under glare; the word before 'sift' is a smudge, read as '&'"}
-  - {text: "alternately with apple sauce to mixture", why: "the word between 'apple sauce' and 'mixture' is a short squiggle; read as 'to' (could be '&' or 'to egg')"}
+  - {text: "1 tsp b. powder", why: "the unit has been heavily gone over in pencil and is a dark blot even at full resolution; it reads as 'tsp' written over something (possibly a corrected 'tbsp' or the reverse). 1 tsp is the best reading but the unit is not certain"}
+  - {text: "eggs", why: "neither side of the card gives the number of eggs; the back only says 'add eggs 1 at a time'"}
+  - {text: "salt", why: "the method on the back sifts salt with the flour but no amount of salt is written on either side"}
+  - {text: "Bake in 350° for hr.", why: "350° is clear. The line ends 'for' and the next line starts 'hr.' with no legible number; the descender of the P of 'Pour' above runs into the start of 'hr.', so a 1 could be hidden there. Probably 1 hr but the number cannot be seen even at full resolution"}
+  - {text: "eggs 1 at a time", why: "clearly 'add eggs 1 at a time'; no number of eggs is written on either side of the card"}
+  - {text: "Gradually add sugar", why: "there is a faint short vertical mark between 'add' and 'sugar'; it may be a stray stroke or a '1' (the front lists 1 C sugar)"}
+  - {text: "salt & spices & sift", why: "the word before 'sift' is a rubbed-out smudge, read as '&'; no amount of salt is given anywhere"}
+  - {text: "alternately with apple sauce to mixture", why: "the mark between 'apple sauce' and 'mixture' is a single squiggle; read as 'to' (could be '&')"}
   - {text: "Pour into greased pan", why: "'pan' is scrawled and no pan size or type is given"}
-  - {text: "Combine nuts raisins, dates stir into flour", why: "cursive scrawl; read from the ingredient list on the front"}
 as_written: |2
   [front]
             Apple Sauce Cake

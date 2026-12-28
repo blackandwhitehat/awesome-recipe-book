@@ -18,22 +18,21 @@ steps:
   - "Spray 9 X 13 pan, put in crumbs and bake 25 min. at 350."
   - "Cool completely."
   - "Mix 2 C 4 X sugar, 2 pkg (8 oz) cream cheese; lay over crumbs; let firm."
-  - "3 pkgs inst jello pudding mix (lemon): mix with 4 ½ c milk; pour over cream cheese mix."
+  - "3 pkgs inst jello pudding mix (lemon): mix with 4 ½ c milk; pour over [unclear word] [Chill?] mix."
   - "Frost with Cool Whip."
 unsure:
   - {text: "Mix 2 C 4 X sugar", why: "the digit before 'C' has been written over heavily (a correction); read as 2"}
-  - {text: "2 pkg (8 oz) Cream Cheese", why: "the digit before 'pkg' has a looped top; read as 2"}
-  - {text: "pour over cream chee / mix", why: "the end of this line is squeezed in at the card edge and very cramped; read as 'pour over cream chee[se] mix' (the word between 'over' and 'chee' is a guess)"}
-  - {text: "4 ½ c milk", why: "written with a wide gap between the 4 and the ½; read as 4½ cups"}
+  - {text: "2 pkg (8 oz) Cream Cheese", why: "the digit before 'pkg' is a looped cursive 2, the same form this writer uses elsewhere; fairly confident"}
+  - {text: "pour over p[?] Chill / mix", why: "two words are squeezed in at the card edge after 'pour over' and are not resolved even at full resolution. The first starts with this writer's p and is 3 or 4 letters (pie? prev.?); the second starts 'Ch' and ends in a tall stroke, so it looks like 'Chil' or 'Chill' rather than 'chee(se)' as first read. The next line starts 'mix', so the sense is either 'pour over (the cream cheese) mix' with a chill instruction added, or 'pour over ... cheese mix'"}
 as_written: |2
                Lemon Cloud Cake
   ½ lb butter - 2 C flour - mix
   spray 9 X 13 pan - put in crumbs and
      bake 25 min. at 350
-    Cool completely
+    Cool Completely
   Mix 2 C 4 X sugar 2 pkg (8 oz) Cream
     Cheese - lay over crumbs - let firm
   3 pkgs inst jello pudding mix (lemon)
-    mix with 4 ½ c milk - pour over cream chee
+    mix with 4 ½ c milk - pour over p[?] Chill
     mix - - frost with cool whip
 ---

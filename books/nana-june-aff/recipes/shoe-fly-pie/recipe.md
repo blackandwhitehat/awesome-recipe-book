@@ -21,13 +21,8 @@ steps:
   - "(continued from p255) thoroughly molasses (in lg. bowl); divide evenly in 2 pie plates."
   - "Sprinkle crumb mixture over top and bake in 350° oven for about 45 minutes."
 unsure:
-  - {text: "¾ tsp baking powder", why: "written as 3/4;"}
-  - {text: "¼ C shortening (generous)", why: "written as 1/4; the word in parentheses is faint and read as 'generous'"}
-  - {text: "Fly", why: "the word 'Fly' is inserted above the line between 'Shoe' and 'Pie'"}
-  - {text: "45", why: "the first digit is written like a cross or plus sign; read as 4, giving 45 minutes, but it is not certain"}
-  - {text: "350°", why: "digits read as 3-5-0 with a small mark after; the 0 is small and open"}
-  - {text: "divide", why: "first word of the second line starts with a blotted letter; read as 'divide'"}
-  - {text: "Thoroughly molasses (in lg. bowl)", why: "the first line repeats the end of the front ('molasses - in lg bowl - thoroughly') rather than adding a new step"}
+  - {text: "add shortening", why: "the end of 'shortening' fades into the stained right edge of the card; read from the visible 'shorten' and the ingredient line above"}
+  - {text: "45", why: "the first digit is a looped cross shape, unlike the open-topped 4 this writer uses elsewhere (450, 1/4); 4 is still the best reading, giving about 45 minutes, but it is not certain"}
 as_written: |2
   [front]
           Shoe Fly Pie

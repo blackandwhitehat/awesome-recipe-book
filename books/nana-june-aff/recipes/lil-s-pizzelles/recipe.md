@@ -29,7 +29,7 @@ steps:
   - "Let stand 1 hr. before cooking."
   - "Enjoy."
 unsure:
-  - {text: "PIZZELLES", why: "the two L's in the underlined title have extra strokes and could be read as 'PIZZELKES'; taken as PIZZELLES"}
+  - {text: "PIZZELLES", why: "taken as a reworked second L, PIZZELLES"}
 as_written: |2
   [front]
                 PIZZELLES                         LIL'S

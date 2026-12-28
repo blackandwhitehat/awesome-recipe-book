@@ -22,9 +22,8 @@ steps:
   - "Place cookies in oven and turn off at once."
   - "Keep door closed until morning."
 unsure:
-  - {text: "3-4 c sugar", why: "clearly typed '3-4 c', but with 2 egg whites this is almost certainly the typist's way of writing ¾ cup, not 3 to 4 cups; left as typed"}
-  - {text: "6 oz. pkg. choc mor.", why: "an ink blot sits just left of the 6; it does not appear to hide a digit but cannot be ruled out"}
-  - {text: "¼tsp salt", why: "small typed fraction; denominator read as 4"}
+  - {text: "3-4 c sugar", why: "With 2 egg whites this is almost certainly the typist's way of writing ¾ cup, not 3 to 4 cups; left as typed"}
+  - {text: "6 oz. pkg. choc mor.", why: "an ink blot sits directly left of the 6, over the space where a preceding character would be; nothing shows through it and 6 oz. is the usual package, but a hidden digit cannot be ruled out"}
 as_written: |2
   Here's what's cookin'  FORGOTTON COOKIES        Serves 50-60
   Recipe from the kitchen of
