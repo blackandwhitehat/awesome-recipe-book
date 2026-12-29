@@ -13,7 +13,7 @@ parts:
       - {qty: "6", unit: "tbsp.", item: "sugar"}
       - {qty: "4", item: "eggs", note: "beaten just enough to mix whites & yolks"}
       - {qty: "1", unit: "tsp.", item: "vanilla"}
-      - {item: "butter", note: "for lightly buttering the custard cups (implied by 'lightly buttered custard cups')"}
+      - {item: "butter", note: "for lightly buttering the custard cups"}
       - {item: "hot water", note: "poured around cups to depth of 1 inch"}
     steps:
       - "Place in saucepan 2½ c. whole milk, ½ tsp. salt, 6 tbsp. sugar."

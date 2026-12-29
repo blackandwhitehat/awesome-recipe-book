@@ -11,8 +11,8 @@ ingredients:
   - {qty: "1½", unit: "c.", item: "sugar"}
   - {qty: "½", unit: "tsp.", item: "light corn syrup"}
   - {qty: "½", unit: "cup", item: "boiling water"}
-  - {qty: "2", item: "stiffly beaten egg whites", note: "named in the method"}
-  - {qty: "1", unit: "tsp", item: "vanilla", note: "named in the method"}
+  - {qty: "2", item: "stiffly beaten egg whites"}
+  - {qty: "1", unit: "tsp", item: "vanilla"}
 steps:
   - "Combine 1½ c. sugar and ½ tsp. light corn syrup with ½ cup boiling water."
   - "Cook until mixture spins a thread (242°F.)."

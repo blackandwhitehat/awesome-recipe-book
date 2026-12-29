@@ -11,8 +11,8 @@ ingredients:
   - {qty: "2", unit: "TB.", item: "catsup"}
   - {qty: "¼", unit: "c.", item: "vinegar"}
   - {qty: "½", unit: "tsp", item: "meat tenderizer"}
-  - {item: "garlic salt", note: "no amount given"}
-  - {item: "herbs for meat", note: "no amount given"}
+  - {item: "garlic salt"}
+  - {item: "herbs for meat"}
 steps:
   - "Combine ½ c. cooking wine, ½ c. wesson oil, 2 TB. catsup, ¼ c. vinegar, ½ tsp meat tenderizer, garlic salt and herbs for meat."
   - "Marinate several hours."

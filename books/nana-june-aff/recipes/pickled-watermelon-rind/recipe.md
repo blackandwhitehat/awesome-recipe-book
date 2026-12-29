@@ -3,7 +3,7 @@ title: "Pickled Watermelon Rind"
 course: pickles-preserves
 cuisine: [american]
 tags: []
-yield: "Makes 3 pints"
+yield: "3 pints"
 oven: "soak overnight; cook until tender; heat sugar & vinegar to boiling; Cook, uncovered until transparent, about 45 minutes"
 source: "typed card"
 ingredients:

@@ -15,10 +15,10 @@ ingredients:
   - {qty: "1½", unit: "C.", item: "white sauce"}
   - {qty: "¼", unit: "C.", item: "grated Parmesan cheese"}
   - {item: "salt, pepper and paprika"}
-  - {qty: "a", unit: "tbsp.", item: "minced onion", note: "for the white sauce; 'onion' is underlined"}
-  - {qty: "3", unit: "tbsp", item: "butter", note: "for the white sauce; 'butter' is underlined"}
-  - {qty: "2", unit: "tbsp", item: "flour", note: "for the white sauce; 'flour' is underlined"}
-  - {qty: "1½", unit: "cups", item: "milk", note: "for the white sauce; 'milk' is underlined"}
+  - {qty: "a", unit: "tbsp.", item: "minced onion", note: "for the white sauce"}
+  - {qty: "3", unit: "tbsp", item: "butter", note: "for the white sauce"}
+  - {qty: "2", unit: "tbsp", item: "flour", note: "for the white sauce"}
+  - {qty: "1½", unit: "cups", item: "milk", note: "for the white sauce"}
 steps:
   - "Butter a shallow baking dish."
   - "Arrange artichoke hearts in it and spread shrimp over them."

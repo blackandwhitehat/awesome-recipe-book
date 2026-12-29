@@ -5,7 +5,7 @@ attribution: "C.C.M."   # as written on the card
 course: meat
 cuisine: [american]
 tags: []
-yield: "Makes six medium sized cutlets"
+yield: "six medium sized cutlets"
 oven: "fry in deep fat (375') until brown"
 source: "typed card"
 ingredients:

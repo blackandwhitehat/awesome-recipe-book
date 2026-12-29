@@ -3,7 +3,7 @@ title: "Lemon Dream"
 course: pies-desserts
 cuisine: [american]
 tags: []
-yield: "Serves 12."
+yield: "12 servings"
 oven: "350°, 20 min. (crust)"
 source: "handwritten card"
 ingredients:

@@ -3,15 +3,15 @@ title: "Forgotten Cookies"
 course: cookies
 cuisine: [american]
 tags: []
-yield: "Serves 50-60"
+yield: "50-60 servings"
 oven: "375°, oven turned off at once; leave until morning"
 source: "typed card"
 ingredients:
   - {qty: "2", item: "egg whites"}
   - {qty: "¼", unit: "tsp", item: "salt"}
   - {qty: "1", unit: "tsp", item: "vanilla"}
-  - {qty: "6", unit: "oz. pkg.", item: "choc mor.", note: "chocolate morsels"}
-  - {qty: "3-4", unit: "c", item: "sugar", note: "almost certainly means ¾ cup, see uncertain"}
+  - {qty: "6", unit: "oz. pkg.", item: "chocolate morsels"}
+  - {qty: "¾", unit: "c", item: "sugar"}
 steps:
   - "Sprinkle salt on egg whites and beat until they form soft peaks."
   - "Beat in sugar 1 tb. at a time."

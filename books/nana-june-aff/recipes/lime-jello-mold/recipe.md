@@ -3,7 +3,7 @@ title: "Lime Jello Mold"
 course: salads
 cuisine: [american]
 tags: []
-yield: "makes 2 molds"
+yield: "2 molds"
 source: "handwritten card"
 ingredients:
   - {qty: "1", unit: "pk", item: "lime jello"}

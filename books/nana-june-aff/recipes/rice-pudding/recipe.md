@@ -14,7 +14,7 @@ ingredients:
   - {qty: "2", unit: "C", item: "milk"}
   - {qty: "1", unit: "t", item: "vanilla"}
   - {item: "nutmeg"}
-  - {item: "butter", note: "to grease the loaf pan; mentioned only in the method"}
+  - {item: "butter", note: "to grease the loaf pan"}
 steps:
   - "Grease loaf pan with butter."
   - "Mix rice and raisins and spoon into pan."

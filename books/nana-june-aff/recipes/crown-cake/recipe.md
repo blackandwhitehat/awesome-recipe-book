@@ -14,11 +14,11 @@ ingredients:
   - {qty: "½", unit: "c.", item: "margerine", note: "first group"}
   - {qty: "1", unit: "tsp.", item: "salt", note: "first group"}
   - {qty: "⅔", unit: "c.", item: "milk", note: "first group"}
-  - {qty: "3", unit: "tsp.", item: "baking powder", note: "'Add'"}
-  - {qty: "⅓", unit: "c.", item: "milk", note: "'Then add'"}
-  - {qty: "2", item: "unbeaten eggs", note: "'Then add'"}
-  - {qty: "1", unit: "tsp.", item: "vanilla", note: "'Then add'"}
-  - {item: "crisco", note: "for rubbing the ring pan; no quantity"}
+  - {qty: "3", unit: "tsp.", item: "baking powder", note: "add"}
+  - {qty: "⅓", unit: "c.", item: "milk", note: "then add"}
+  - {qty: "2", item: "unbeaten eggs", note: "then add"}
+  - {qty: "1", unit: "tsp.", item: "vanilla", note: "then add"}
+  - {item: "crisco", note: "for rubbing the ring pan"}
 steps:
   - "Put all together in bowl and beat with mixer for 2 minutes: the sifted flour, sugar, margarine, salt and 2/3 c. milk."
   - "Add 3 tsp. baking powder."

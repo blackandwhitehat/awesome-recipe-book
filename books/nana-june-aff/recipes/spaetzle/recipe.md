@@ -3,7 +3,7 @@ title: "Spaetzle"
 course: vegetables-sides
 cuisine: [german]
 tags: []
-yield: "Makes 8 servings"
+yield: "8 servings"
 oven: "Cook 6-8 minutes; saute about 2-3 minutes"
 source: "typed card"
 ingredients:

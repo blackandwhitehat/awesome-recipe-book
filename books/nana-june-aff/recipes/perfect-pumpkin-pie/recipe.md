@@ -5,7 +5,7 @@ published_source: "Ready Crust label"
 course: pies-desserts
 cuisine: [american]
 tags: []
-yield: "Servings: 8"
+yield: "8 servings"
 oven: "425°F for 15 minutes, then 350°F for 35 to 40 minutes longer (prep time 15 minutes, baking time 55 minutes)"
 source: "clipping"
 ingredients:

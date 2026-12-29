@@ -12,7 +12,7 @@ ingredients:
   - {qty: "1", unit: "TB.", item: "melted butter (oil etc.)"}
   - {qty: "½", unit: "C.", item: "milk", note: "used as ¼ cup, then the remaining ¼ cup"}
   - {qty: "1", unit: "TB.", item: "gran. sugar"}
-  - {item: "can peaches (2½ size)", note: "'only make half receipe' if using canned"}
+  - {item: "can peaches (2½ size)", note: "only make half recipe if using canned"}
   - {qty: "12", item: "fresh peaches, cut in half and stoned", note: "for whole recipe"}
   - {item: "powdered sugar", note: "to sprinkle on fresh peaches before dipping"}
   - {item: "deep fat", note: "for frying"}

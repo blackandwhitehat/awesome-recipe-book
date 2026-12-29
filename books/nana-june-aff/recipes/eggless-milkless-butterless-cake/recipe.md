@@ -3,7 +3,7 @@ title: "Eggless, Milkless, Butterless Cake"
 course: cakes
 cuisine: [american]
 tags: []
-oven: "slow oven (300-325°), about 35\" (minutes)"
+oven: "slow oven (300-325°), about 35 minutes"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "⅓", unit: "cup", item: "lard or substitute"}

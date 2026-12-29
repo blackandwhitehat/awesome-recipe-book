@@ -11,7 +11,7 @@ ingredients:
   - {qty: "½", unit: "lb.", item: "cream cheese"}
   - {qty: "¼", unit: "C", item: "dry sherry"}
   - {qty: "¼", unit: "C", item: "sour cream"}
-  - {qty: "1", unit: "T", item: "grated onion", note: "'grated' partly lost in a stain"}
+  - {qty: "1", unit: "T", item: "grated onion"}
   - {qty: "3", unit: "T", item: "chili sauce"}
   - {qty: "1", unit: "t.", item: "worchest. sauce"}
   - {qty: "¼", unit: "t.", item: "pepper"}

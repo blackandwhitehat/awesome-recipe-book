@@ -3,7 +3,7 @@ title: "Wild Rice"
 course: vegetables-sides
 cuisine: [american]
 tags: []
-yield: "Makes 3 or 4 servings"
+yield: "3 or 4 servings"
 oven: "let stand at least 4 hours or overnite; boil gently uncovered 35 to 40 minutes"
 source: "typed card"
 ingredients:
@@ -11,7 +11,7 @@ ingredients:
   - {qty: "⅔", unit: "c.", item: "raw wild rice, washed"}
   - {qty: "1", unit: "tsp", item: "salt"}
   - {qty: "4", unit: "tsp.", item: "butter or margarine"}
-  - {qty: "4", unit: "cups", item: "water", note: "second 4 cups, for cooking (named in the method, not in the list)"}
+  - {qty: "4", unit: "cups", item: "water", note: "second 4 cups, for cooking"}
 steps:
   - "Pour boiling water over wild rice in medium bowl."
   - "Cover and let stand at least 4 hours or overnight. Drain."

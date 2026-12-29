@@ -11,7 +11,7 @@ ingredients:
   - {qty: "1", unit: "t", item: "cinnamon"}
   - {qty: "3", unit: "c", item: "sugar"}
   - {qty: "1", unit: "c", item: "oil"}
-  - {qty: "4", item: "eggs", note: "lg (large)"}
+  - {qty: "4", item: "eggs", note: "large"}
   - {qty: "1½", unit: "t", item: "salt"}
   - {qty: "1", unit: "c", item: "pumpkin"}
   - {qty: "⅔", unit: "c", item: "water"}

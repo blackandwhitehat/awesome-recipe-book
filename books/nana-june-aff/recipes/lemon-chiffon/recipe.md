@@ -3,7 +3,7 @@ title: "Lemon Chiffon"
 course: pies-desserts
 cuisine: [american]
 tags: []
-yield: "makes 4 cups"
+yield: "4 cups"
 oven: "blend about 1 min. at low speed, 1 min. at high speed; chill until set (30 min)"
 source: "handwritten card"
 ingredients:

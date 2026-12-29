@@ -8,7 +8,7 @@ cuisine: [american]
 tags: []
 source: "typed card with handwritten notes"
 ingredients:
-  - {qty: "1", unit: "doz", item: "bullnose clams", note: "'Grind up'"}
+  - {qty: "1", unit: "doz", item: "bullnose clams", note: "grind up"}
   - {item: "clam juice", note: "strain and combine with clams"}
   - {qty: "about 5 or 6", unit: "cups", item: "potatoes, diced", note: "boiled with salt & pepper"}
   - {item: "salt"}

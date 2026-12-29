@@ -12,9 +12,9 @@ ingredients:
   - {qty: "1", item: "egg", note: "beaten"}
   - {qty: "¼", unit: "C", item: "molasses"}
   - {qty: "2", unit: "C", item: "sifted flour", note: "add small amount at a time"}
-  - {qty: "2", unit: "tsp", item: "b. soda", note: "baking soda"}
+  - {qty: "2", unit: "tsp", item: "baking soda"}
   - {qty: "¼", unit: "tsp", item: "salt"}
-  - {qty: "1", unit: "tsp", item: "cin", note: "cinnamon"}
+  - {qty: "1", unit: "tsp", item: "cinnamon"}
   - {qty: "¾", unit: "tsp", item: "cloves"}
   - {qty: "¾", unit: "tsp", item: "ginger"}
   - {item: "powdered sugar", note: "to sprinkle on"}

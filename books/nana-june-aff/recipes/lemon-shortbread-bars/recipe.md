@@ -3,7 +3,7 @@ title: "Lemon Shortbread Bars"
 course: cookies
 cuisine: [american]
 tags: []
-yield: "Makes 24 bars"
+yield: "24 bars"
 oven: "300 degrees, 45 to 50 minutes"
 source: "clipping"
 ingredients:

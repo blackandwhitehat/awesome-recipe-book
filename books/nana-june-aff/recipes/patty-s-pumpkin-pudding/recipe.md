@@ -6,7 +6,7 @@ tags: []
 oven: "350°F, about 40 minutes"
 source: "typed card with handwritten notes"
 ingredients:
-  - {qty: "½", unit: "cup", item: "sugar", note: "see uncertain"}
+  - {qty: "½", unit: "cup", item: "sugar"}
   - {qty: "1", unit: "teaspoon", item: "cinnamon"}
   - {qty: "½", unit: "teaspoon", item: "salt"}
   - {qty: "¼", unit: "teaspoon", item: "ground ginger", note: "optional"}

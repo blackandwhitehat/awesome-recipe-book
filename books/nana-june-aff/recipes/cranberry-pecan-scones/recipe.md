@@ -5,7 +5,7 @@ published_source: "Pathmark"
 course: breads
 cuisine: [american]
 tags: []
-yield: "Serves 8"
+yield: "8 servings"
 oven: "425°F, 10 to 20 minutes, or until light brown"
 source: "clipping"
 ingredients:

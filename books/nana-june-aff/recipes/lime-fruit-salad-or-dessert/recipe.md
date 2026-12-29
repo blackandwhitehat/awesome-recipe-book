@@ -3,7 +3,7 @@ title: "Lime Fruit Salad or Dessert"
 course: salads
 cuisine: [american]
 tags: []
-yield: "Serves 12"
+yield: "12 servings"
 oven: "Chill overnite"
 source: "typed card"
 ingredients:

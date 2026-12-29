@@ -21,7 +21,7 @@ ingredients:
   - {qty: "⅛", unit: "tsp.", item: "sugar"}
   - {item: "fresh ground pepper"}
   - {qty: "½", unit: "tsp.", item: "prepared horseradish"}
-  - {qty: "¼", unit: "tsp.", item: "celery seed", note: "the fraction touches the '1' of the next line"}
+  - {qty: "¼", unit: "tsp.", item: "celery seed"}
   - {qty: "1", unit: "tsp.", item: "worcestershire sauce"}
   - {qty: "1", unit: "tbls.", item: "lemon juice"}
   - {qty: "1", unit: "tbsp.", item: "capers", note: "well drained"}

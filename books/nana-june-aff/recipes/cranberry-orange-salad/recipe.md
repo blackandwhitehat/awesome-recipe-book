@@ -3,14 +3,14 @@ title: "Cranberry Orange Salad"
 course: salads
 cuisine: [american]
 tags: []
-yield: "makes 6 helpings"
+yield: "6 helpings"
 source: "handwritten card"
 ingredients:
   - {qty: "1½", unit: "c", item: "raw cranberries", note: "put thru chopper"}
   - {qty: "½", item: "large orange", note: "put thru chopper"}
   - {qty: "½", unit: "c", item: "sugar"}
   - {qty: "1", unit: "package", item: "lemon gelatine"}
-  - {qty: "1½", unit: "c", item: "boiling water", note: "see uncertain"}
+  - {qty: "1½", unit: "c", item: "boiling water"}
 steps:
   - "Put 1½ c raw cranberries and ½ large orange thru chopper."
   - "Add ½ c sugar and mix well."

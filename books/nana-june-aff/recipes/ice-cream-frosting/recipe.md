@@ -5,13 +5,13 @@ cuisine: [american]
 tags: []
 source: "typed card"
 ingredients:
-  - {qty: "2", unit: "C.", item: "confectioner sugar", note: "first (left) column"}
-  - {qty: "½", unit: "C.", item: "milk", note: "first (left) column"}
-  - {qty: "2", item: "eggs", note: "first (left) column"}
-  - {qty: "pinch", item: "salt", note: "first (left) column"}
-  - {qty: "½", unit: "T.", item: "vanilla", note: "first (left) column"}
-  - {qty: "4", unit: "squares", item: "unsweetened chocolate", note: "second (right) column"}
-  - {qty: "6", unit: "T.", item: "butter", note: "second (right) column"}
+  - {qty: "2", unit: "C.", item: "confectioner sugar", note: "1st row"}
+  - {qty: "½", unit: "C.", item: "milk", note: "1st row"}
+  - {qty: "2", item: "eggs", note: "1st row"}
+  - {qty: "pinch", item: "salt", note: "1st row"}
+  - {qty: "½", unit: "T.", item: "vanilla", note: "1st row"}
+  - {qty: "4", unit: "squares", item: "unsweetened chocolate"}
+  - {qty: "6", unit: "T.", item: "butter"}
 steps:
   - "Combine 1st row."
   - "Put bowl in another bowl of ice water."

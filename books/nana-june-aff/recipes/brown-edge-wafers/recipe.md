@@ -11,7 +11,7 @@ ingredients:
   - {qty: "½", unit: "cup", item: "sugar"}
   - {qty: "1", item: "egg", note: "unbeaten"}
   - {qty: "¾ - 1", unit: "cup", item: "flour"}
-  - {qty: "½", unit: "tsp", item: "van.", note: "vanilla"}
+  - {qty: "½", unit: "tsp", item: "vanilla"}
 steps:
   - "Cream together ½ cup (¼ lb) butter, ½ cup sugar, 1 egg unbeaten, ¾ to 1 cup flour and ½ tsp van."
   - "Drop by ½ tsp on floured baking sheet and bake 10 min. at 350°."

@@ -19,7 +19,7 @@ ingredients:
   - {qty: "1", unit: "Pkg (6 oz)", item: "Pizza cheese slices"}
   - {qty: "¼", unit: "cup", item: "dry bread crumbs"}
   - {qty: "2", unit: "tbsp", item: "grated Romano-Parmesan cheese"}
-  - {qty: "1", unit: "tbsp.", item: "melted butter", note: "'melted' is underlined"}
+  - {qty: "1", unit: "tbsp.", item: "melted butter"}
 steps:
   - "Heat the 2 tbsp butter in heavy skillet and saute veal on each side till lightly browned, 5 to 7 min."
   - "Lift meat from skillet to piece of aluminum foil and keep warm in 250 oven."

@@ -3,7 +3,7 @@ title: "Colcannon"
 course: vegetables-sides
 cuisine: [irish]
 tags: []
-yield: "Makes six servings"
+yield: "six servings"
 oven: "Over low heat"
 source: "clipping"
 ingredients:

@@ -9,7 +9,7 @@ ingredients:
   - {qty: "2", unit: "TB", item: "butter"}
   - {qty: "1", unit: "TB", item: "veg oil"}
   - {qty: "5-6", item: "onions", note: "sliced"}
-  - {item: "sherry", note: "uncertain reading (see uncertain)"}
+  - {item: "sherry"}
   - {qty: "1", unit: "qt", item: "beef bouillon"}
   - {item: "bread", note: "slices, buttered and toasted in oven; 1 slice per cup"}
   - {item: "cheese", note: "on top of the bread"}

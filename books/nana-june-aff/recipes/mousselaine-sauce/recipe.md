@@ -3,7 +3,7 @@ title: "Mousselaine Sauce"
 course: sauces-dressings
 cuisine: [french]
 tags: []
-yield: "This recipe makes 1 cup sauce."
+yield: "1 cup sauce"
 oven: "cook over very low heat for 2 minutes"
 source: "typed card"
 ingredients:

@@ -18,7 +18,7 @@ parts:
       - {qty: "3", unit: "tsp", item: "baking powder", note: "sift together"}
       - {qty: "1", unit: "tsp", item: "baking soda", note: "sift together"}
       - {qty: "1", unit: "tsp.", item: "vanilla"}
-      - {qty: "½", unit: "pint", item: "sour cream", note: "fold in; an erased character sits just before the ½"}
+      - {qty: "½", unit: "pint", item: "sour cream", note: "fold in"}
     steps:
       - "Cream together till light and fluffy ½ lb. butter or margarine with 1 cup sugar."
       - "Add 3 eggs and beat."

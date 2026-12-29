@@ -10,7 +10,7 @@ ingredients:
   - {qty: "1", unit: "C", item: "sugar", note: "for the crumbs"}
   - {qty: "¾", unit: "c", item: "flour", note: "for the crumbs"}
   - {qty: "1", unit: "stick", item: "oleo", note: "for the crumbs"}
-  - {item: "cinnamon", note: "no amount given"}
+  - {item: "cinnamon"}
   - {qty: "4 - 5", item: "apples", note: "about; cut in slices"}
   - {qty: "¼", unit: "c", item: "water"}
   - {item: "lemon juice", note: "a little; optional"}

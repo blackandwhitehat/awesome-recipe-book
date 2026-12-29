@@ -7,7 +7,7 @@ source: "handwritten card"
 ingredients:
   - {qty: "6", item: "eggs"}
   - {qty: "12", unit: "TB", item: "sugar"}
-  - {qty: "1", unit: "tsp", item: "van.", note: "vanilla"}
+  - {qty: "1", unit: "tsp", item: "vanilla"}
   - {qty: "1", unit: "TB", item: "anise seed"}
   - {qty: "1½", unit: "c", item: "flour"}
   - {qty: "12", unit: "TB", item: "Crisco", note: "melted"}

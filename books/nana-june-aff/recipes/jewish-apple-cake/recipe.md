@@ -17,8 +17,8 @@ ingredients:
   - {qty: "5", item: "large apples", note: "(I use 7); sliced"}
   - {qty: "2", unit: "teaspoons", item: "cinnamon", note: "sprinkled on the apples"}
   - {qty: "5", unit: "tablespoons", item: "sugar", note: "sprinkled on the apples"}
-  - {qty: "2½", unit: "tsp", item: "vanilla", note: "reading uncertain"}
-  - {qty: "1", unit: "tsp", item: "salt", note: "reading uncertain"}
+  - {qty: "2½", unit: "tsp", item: "vanilla"}
+  - {qty: "1", unit: "tsp", item: "salt"}
 steps:
   - "Combine first six ingredients in bowl and mix well."
   - "Grease tube pan and dust with flour."

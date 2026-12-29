@@ -16,7 +16,7 @@ ingredients:
   - {item: "salt & pepper", note: "to taste"}
   - {qty: "dash", item: "paprika"}
   - {item: "pimento strips"}
-  - {qty: "a little", item: "butter", note: "mentioned only in the directions, for cooking the pepper"}
+  - {qty: "a little", item: "butter", note: "for cooking the pepper"}
 steps:
   - "Chop pepper very fine and partially cook (about 3 minutes) in a little butter."
   - "Add to crabmeat which has been carefully picked over to remove shell bits."

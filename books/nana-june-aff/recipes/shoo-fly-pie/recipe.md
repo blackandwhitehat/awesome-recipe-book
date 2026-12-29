@@ -5,7 +5,7 @@ attribution: "Doris"   # as written on the card
 course: pies-desserts
 cuisine: [pennsylvania-dutch]
 tags: []
-yield: "Makes one large pie"
+yield: "one large pie"
 oven: "350° for about ¾ hour"
 source: "typed card"
 ingredients:

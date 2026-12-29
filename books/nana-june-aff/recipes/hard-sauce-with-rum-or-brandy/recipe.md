@@ -3,7 +3,7 @@ title: "Hard Sauce with Rum or Brandy"
 course: sauces-dressings
 cuisine: [american]
 tags: []
-yield: "Makes 8 to 10 servings"
+yield: "8 to 10 servings"
 source: "handwritten card"
 ingredients:
   - {qty: "½", unit: "C.", item: "soft butter"}

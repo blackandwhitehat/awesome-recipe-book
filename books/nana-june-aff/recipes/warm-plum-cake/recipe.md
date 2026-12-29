@@ -6,12 +6,12 @@ tags: []
 oven: "oven 425°, about 25 min."
 source: "typed card"
 ingredients:
-  - {qty: "1", unit: "c.", item: "all purpose flour", note: "sifted; group headed 'Mix like pastry:'"}
+  - {qty: "1", unit: "c.", item: "all purpose flour", note: "sifted; mix like pastry"}
   - {qty: "3", unit: "tbsp.", item: "sugar", note: "mix like pastry"}
   - {qty: "¼", unit: "tsp.", item: "salt", note: "mix like pastry"}
   - {qty: "2", unit: "tsp.", item: "baking powder", note: "mix like pastry"}
   - {qty: "1½", unit: "tbsp.", item: "butter", note: "mix like pastry"}
-  - {qty: "1", item: "egg", note: "group headed 'Add'"}
+  - {qty: "1", item: "egg", note: "add"}
   - {qty: "2", unit: "tbsp.", item: "milk", note: "to make stiff batter"}
   - {item: "prune plums", note: "pitted, to cover top closely, cut side up"}
   - {item: "sugar & cinnamon", note: "to sprinkle generously over the plums"}

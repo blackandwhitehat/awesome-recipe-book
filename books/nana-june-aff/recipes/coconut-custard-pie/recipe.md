@@ -10,7 +10,7 @@ ingredients:
   - {qty: "½", unit: "C", item: "sugar"}
   - {qty: "3", unit: "C", item: "milk", note: "scalded"}
   - {qty: "1", unit: "C", item: "coconut"}
-  - {qty: "1", item: "pie shell", note: "named in the method only"}
+  - {qty: "1", item: "pie shell"}
 steps:
   - "Combine eggs and sugar, add milk gradually."
   - "Then add coconut + mix."

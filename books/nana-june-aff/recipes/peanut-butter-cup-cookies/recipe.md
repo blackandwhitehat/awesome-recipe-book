@@ -3,7 +3,7 @@ title: "Peanut Butter Cup Cookies"
 course: cookies
 cuisine: [american]
 tags: []
-yield: "36 cookies (dough rolled into 36 balls)"
+yield: "36 cookies"
 oven: "350°, 8-10 minutes"
 source: "typed card"
 ingredients:

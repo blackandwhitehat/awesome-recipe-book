@@ -12,7 +12,7 @@ ingredients:
   - {qty: "1½", item: "sugar"}
   - {qty: "½", unit: "c", item: "milk"}
   - {qty: "2", unit: "c", item: "flour"}
-  - {qty: "2", unit: "tsp", item: "baking p", note: "the method says baking powder"}
+  - {qty: "2", unit: "tsp", item: "baking powder"}
   - {qty: "1", unit: "tsp", item: "vanilla"}
   - {qty: "3", item: "eggs"}
 steps:

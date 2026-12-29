@@ -3,7 +3,7 @@ title: "Cream of Broccoli Soup"
 course: soups
 cuisine: [american]
 tags: []
-oven: "cook 3 min., then 10 min. longer (stove top)"
+oven: "cook 3 min., then 10 min. longer"
 source: "typed card"
 ingredients:
   - {qty: "2", unit: "tbs.", item: "melted butter"}

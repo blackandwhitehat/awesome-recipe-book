@@ -21,7 +21,7 @@ parts:
       - {qty: "2", unit: "cups", item: "dry white wine"}
       - {qty: "1", unit: "cup", item: "mild vinegar", note: "three-fourths cup cider vinegar of 5 per cent acidity mixed with one-fourth cup water"}
       - {qty: "½", unit: "cup", item: "olive oil"}
-      - {item: "shallow hot fat", note: "for sauteing; named in the method"}
+      - {item: "shallow hot fat", note: "for sauteing"}
     steps:
       - "(1) Place steaks in an enamel, glass or earthenware bowl. Add remaining ingredients. Let stand in refrigerator twenty-four hours. Turn meat several times in marinade."
       - "(2) Remove steaks. Dry. Reserve marinade."
@@ -39,7 +39,7 @@ parts:
       - {qty: "1", unit: "cup", item: "strained marinade from venison steaks"}
       - {qty: "1½", unit: "cups", item: "brown sauce", note: "canned meat gravy or sauce made from a venison-bone stock"}
       - {qty: "6", item: "peppercorns, crushed"}
-      - {qty: "¼", unit: "teaspoon", item: "thyme", note: "'¼ teaspoon or less'"}
+      - {qty: "¼", unit: "teaspoon", item: "thyme", note: "or less"}
       - {item: "salt", note: "to taste"}
       - {qty: "¼", unit: "cup", item: "red currant jelly"}
     steps:

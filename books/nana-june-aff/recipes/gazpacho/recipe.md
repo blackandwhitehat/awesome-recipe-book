@@ -6,7 +6,7 @@ year: 1975
 course: soups
 cuisine: [spanish]
 tags: []
-yield: "Makes 6 servings"
+yield: "6 servings"
 oven: "Refrigerate, covered 3 hr. or longer"
 source: "typed card"
 ingredients:
@@ -23,7 +23,7 @@ ingredients:
   - {qty: "⅛", unit: "t", item: "black pepper"}
   - {qty: "2", unit: "slices", item: "white bread", note: "or ½ C packaged croutons"}
   - {qty: "2", unit: "cloves", item: "garlic, peeled & split"}
-  - {qty: "2", unit: "T", item: "olive oil", note: "second quantity of olive oil, listed in the right-hand column"}
+  - {qty: "2", unit: "T", item: "olive oil"}
   - {qty: "½", unit: "C", item: "chopped chives"}
 steps:
   - "Dip tomatoes in boiling water 1 min, lift out with slotted spoon, cut out stem end, peel."

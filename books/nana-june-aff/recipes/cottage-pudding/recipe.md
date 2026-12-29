@@ -6,10 +6,10 @@ tags: []
 oven: "35 minutes at 350°, greased tube pan"
 source: "typed card"
 ingredients:
-  - {qty: "2¼", unit: "cups", item: "sifted flour", note: "see uncertain"}
+  - {qty: "2¼", unit: "cups", item: "sifted flour"}
   - {qty: "4", unit: "tsp", item: "baking powder"}
   - {qty: "½", unit: "tsp.", item: "salt"}
-  - {qty: "¼", unit: "cup", item: "butter or shortening", note: "see uncertain"}
+  - {qty: "¼", unit: "cup", item: "butter or shortening"}
   - {qty: "⅔", unit: "cups", item: "sugar"}
   - {qty: "1", item: "egg", note: "unbeaten"}
   - {qty: "1", unit: "cup", item: "milk"}

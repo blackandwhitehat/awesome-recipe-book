@@ -10,10 +10,10 @@ source: "typed card"
 ingredients:
   - {qty: "1½", unit: "cups", item: "sugar", note: "cream together with the butter"}
   - {qty: "¼", unit: "lb.", item: "butter"}
-  - {qty: "2", item: "eggs unbeaten", note: "'then add'"}
+  - {qty: "2", item: "eggs unbeaten", note: "then add"}
   - {qty: "3", unit: "cups", item: "flour", note: "alternately with the milk, a third at a time"}
   - {qty: "1", unit: "cup", item: "milk", note: "a third at a time"}
-  - {qty: "2", unit: "tsp.", item: "baking powder", note: "'then add'"}
+  - {qty: "2", unit: "tsp.", item: "baking powder", note: "then add"}
   - {qty: "1", unit: "cup", item: "seedless raisins"}
   - {item: "nutmeg", note: "to taste"}
 steps:

@@ -8,7 +8,7 @@ source: "handwritten card"
 ingredients:
   - {qty: "½", unit: "lb", item: "butter"}
   - {qty: "2", unit: "C", item: "flour"}
-  - {qty: "2", unit: "C", item: "4 X sugar", note: "confectioners sugar"}
+  - {qty: "2", unit: "C", item: "confectioners sugar"}
   - {qty: "2", unit: "pkg", item: "cream cheese", note: "8 oz"}
   - {qty: "3", unit: "pkgs", item: "inst jello pudding mix", note: "lemon"}
   - {qty: "4 ½", unit: "c", item: "milk"}

@@ -7,7 +7,7 @@ yield: "6 cucumbers"
 oven: "put on ice for at least an hour; whip dressing 5 minutes"
 source: "typed card"
 ingredients:
-  - {qty: "6", item: "cucumbers", note: "from the '(6 cucumbers)' after the title"}
+  - {qty: "6", item: "cucumbers"}
   - {qty: "1", unit: "cup", item: "sour cream dressing"}
   - {qty: "4", item: "chopped olives"}
   - {item: "sprigs of parsley", note: "garnish"}

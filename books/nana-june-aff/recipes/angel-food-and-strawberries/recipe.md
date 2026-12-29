@@ -5,11 +5,11 @@ attribution: "LOLL"   # as written on the card
 course: pies-desserts
 cuisine: [american]
 tags: []
-yield: "serves 8-10"
+yield: "8-10 servings"
 source: "typed card"
 ingredients:
   - {qty: "4½-5", unit: "cups", item: "angel food", note: "cake, broken into small pieces"}
-  - {qty: "1", unit: "3-3½ oz pk.", item: "inst. van. pud.", note: "instant vanilla pudding"}
+  - {qty: "1", unit: "3-3½ oz pk.", item: "instant vanilla pudding"}
   - {qty: "1", unit: "cup", item: "cold milk"}
   - {qty: "1", unit: "pint", item: "vanilla ice cream"}
   - {qty: "1", unit: "pkg.", item: "strawberry Jello", note: "3 oz"}

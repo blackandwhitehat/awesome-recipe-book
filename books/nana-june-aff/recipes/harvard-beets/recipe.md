@@ -5,7 +5,7 @@ cuisine: [american]
 tags: []
 source: "typed card"
 ingredients:
-  - {qty: "1", unit: "can", item: "beets -- drained", note: "diced, per the method"}
+  - {qty: "1", unit: "can", item: "beets -- drained", note: "diced"}
   - {qty: "⅔", unit: "C.", item: "beet juice"}
   - {qty: "⅓", unit: "C.", item: "vinegar"}
   - {qty: "⅓", unit: "C.", item: "sugar"}

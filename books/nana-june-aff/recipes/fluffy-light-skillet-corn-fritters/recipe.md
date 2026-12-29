@@ -5,7 +5,7 @@ published_source: "Log Cabin and Wesson Oil advertisement"
 course: vegetables-sides
 cuisine: [american]
 tags: []
-yield: "Makes 24"
+yield: "24"
 oven: "cook about 4 minutes in hot oil"
 source: "clipping"
 ingredients:

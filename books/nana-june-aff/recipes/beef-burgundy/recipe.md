@@ -3,7 +3,7 @@ title: "Beef Burgundy"
 course: meat
 cuisine: [french]
 tags: []
-yield: "Serves 8"
+yield: "8 servings"
 oven: "simmer over low heat 2½ to 3 hours"
 source: "typed card"
 ingredients:

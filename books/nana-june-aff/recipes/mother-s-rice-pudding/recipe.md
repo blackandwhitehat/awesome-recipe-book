@@ -5,7 +5,7 @@ attribution: "Mother"   # as written on the card
 course: puddings
 cuisine: [american]
 tags: []
-yield: "Serves: 4"
+yield: "4 servings"
 oven: "high heat to a rolling boil, then simmer slowly for 15 minutes; let cool 10 minutes; refrigerate at least 30 minutes"
 source: "handwritten card"
 ingredients:

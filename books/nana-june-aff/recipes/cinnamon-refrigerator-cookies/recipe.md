@@ -9,7 +9,7 @@ ingredients:
   - {qty: "2¼", unit: "C", item: "flour"}
   - {qty: "½", unit: "C", item: "sugar"}
   - {qty: "1", unit: "C", item: "butter"}
-  - {qty: "1", item: "egg", note: "sep (separated)"}
+  - {qty: "1", item: "egg", note: "separated"}
   - {qty: "3", unit: "T", item: "brown sugar", note: "mixed with the cinnamon"}
   - {qty: "1", unit: "t", item: "cinnamon", note: "mixed with the brown sugar"}
 steps:

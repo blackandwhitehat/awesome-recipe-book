@@ -11,7 +11,7 @@ ingredients:
   - {qty: "1", unit: "T", item: "vinegar"}
   - {qty: "a little", item: "sugar"}
   - {qty: "½ to 1", unit: "bottle", item: "chili sauce"}
-  - {qty: "a little", item: "ketchup", note: "'also maybe a little ketchup'"}
+  - {qty: "a little", item: "ketchup", note: "maybe"}
 steps:
   - "Brown 1 lb. hamburger."
   - "Brown 1 onion."

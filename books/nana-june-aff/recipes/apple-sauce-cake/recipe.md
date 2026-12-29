@@ -7,7 +7,7 @@ oven: "350°, 1 hr."
 source: "handwritten card"
 ingredients:
   - {qty: "2¾", unit: "C", item: "flour"}
-  - {qty: "1", unit: "tsp", item: "b. powder", note: "baking powder"}
+  - {qty: "1", unit: "tsp", item: "baking powder"}
   - {qty: "½", unit: "tsp", item: "baking soda"}
   - {qty: "1", unit: "tsp", item: "cinnamon"}
   - {qty: "1", unit: "tsp", item: "ground cloves"}
@@ -18,7 +18,7 @@ ingredients:
   - {qty: "1", unit: "C", item: "raisins"}
   - {qty: "1", unit: "C", item: "chop dates", note: "chopped"}
   - {qty: "2", unit: "C", item: "apple sauce"}
-  - {qty: "1", unit: "C", item: "10 x sugar", note: "confectioners' sugar, for the drizzle"}
+  - {qty: "1", unit: "C", item: "confectioners' sugar", note: "for the drizzle"}
   - {qty: "1-2", unit: "Tb", item: "lemon juice", note: "for the drizzle"}
   - {qty: "1", unit: "Tsp", item: "grated rind", note: "lemon rind, for the drizzle"}
   - {item: "eggs"}

@@ -6,11 +6,11 @@ year: 1980
 course: pies-desserts
 cuisine: [american]
 tags: []
-oven: "chill at least 4 hours (no baking)"
+oven: "chill at least 4 hours"
 source: "clipping"
 ingredients:
   - {qty: "2", unit: "envelopes", item: "DREAM WHIP Whipped Topping Mix"}
-  - {qty: "2¾", unit: "cups", item: "cold milk", note: "'cold' is underlined"}
+  - {qty: "2¾", unit: "cups", item: "cold milk"}
   - {qty: "1", unit: "teaspoon", item: "vanilla"}
   - {qty: "2", unit: "packages", item: "JELL-O Brand Vanilla or Coconut Cream Flavor Instant Pudding", note: "4-serving size"}
   - {qty: "1⅓", unit: "cups", item: "BAKER'S ANGEL FLAKE Coconut", note: "about"}

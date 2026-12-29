@@ -7,9 +7,9 @@ tags: []
 source: "handwritten card"
 ingredients:
   - {qty: "1", unit: "can", item: "whole cranberries"}
-  - {qty: "1", unit: "lg pk", item: "red jello", note: "'rasp' (raspberry) written above the line; or 2 small packages"}
+  - {qty: "1", unit: "lg pk", item: "red raspberry jello", note: "or 2 small packages"}
   - {qty: "1", unit: "C.", item: "water"}
-  - {qty: "1", unit: "can", item: "crushed pineapple", note: "lg (large)"}
+  - {qty: "1", unit: "can", item: "crushed pineapple", note: "large"}
 steps:
   - "Mix together and chill."
 unsure:

@@ -3,7 +3,7 @@ title: "Chicken or Turkey Casserole"
 course: poultry
 cuisine: [german]
 tags: []
-yield: "Serves 6-8"
+yield: "6-8 servings"
 oven: "350, about 30 minutes or until heated thru"
 source: "typed card"
 ingredients:

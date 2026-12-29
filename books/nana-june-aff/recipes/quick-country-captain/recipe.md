@@ -3,7 +3,7 @@ title: "Quick Country Captain"
 course: poultry
 cuisine: [american-regional]
 tags: []
-yield: "Serves 4-6"
+yield: "4-6 servings"
 source: "handwritten card"
 ingredients:
   - {qty: "2", item: "large frying chicken breasts", note: "skinned, boned"}

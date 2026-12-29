@@ -3,11 +3,11 @@ title: "Icing (Crisco and butter)"
 course: frostings
 cuisine: [american]
 tags: []
-oven: "beat 10 minutes (not baked)"
+oven: "beat 10 minutes"
 source: "typed card"
 ingredients:
   - {qty: "½", unit: "cup", item: "Crisco"}
-  - {qty: "½", unit: "cup", item: "butter", note: "beat 10 minutes (the 10 is underlined)"}
+  - {qty: "½", unit: "cup", item: "butter", note: "beat 10 minutes"}
   - {qty: "1", unit: "teas.", item: "vanilla"}
   - {qty: "1", unit: "cup", item: "granulated sugar"}
   - {qty: "¾", unit: "cup", item: "warm milk", note: "add slowly"}

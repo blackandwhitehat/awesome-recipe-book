@@ -13,8 +13,8 @@ ingredients:
   - {qty: "½", unit: "tsp.", item: "salt"}
   - {qty: "4", unit: "cups", item: "milk"}
   - {item: "vanilla"}
-  - {qty: "2 or 3", unit: "slices", item: "bread", note: "cut in strips; named in the method"}
-  - {item: "melted butter", note: "for dipping the bread; named in the method, no quantity"}
+  - {qty: "2 or 3", unit: "slices", item: "bread", note: "cut in strips"}
+  - {item: "melted butter", note: "for dipping the bread"}
 steps:
   - "Beat all together with beater: eggs, sugar, salt, milk, vanilla."
   - "Cut 2 or 3 slices bread in strips, dip in melted butter; lay in bottom of baking dish; cover with milk mixture."

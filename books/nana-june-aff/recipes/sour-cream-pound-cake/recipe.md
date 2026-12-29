@@ -12,9 +12,9 @@ ingredients:
   - {qty: "3", unit: "C", item: "sugar"}
   - {qty: "6", item: "eggs"}
   - {qty: "8", unit: "oz.", item: "sour cream"}
-  - {qty: "3", unit: "C", item: "flour", note: "right-hand column"}
-  - {qty: "¼", unit: "t.", item: "baking soda", note: "right-hand column"}
-  - {qty: "2", unit: "t.", item: "vanilla", note: "right-hand column"}
+  - {qty: "3", unit: "C", item: "flour"}
+  - {qty: "¼", unit: "t.", item: "baking soda"}
+  - {qty: "2", unit: "t.", item: "vanilla"}
 steps:
   - "Cream butter and sugar."
   - "Add eggs one at a time and beat well."

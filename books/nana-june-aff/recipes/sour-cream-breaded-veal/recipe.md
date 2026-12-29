@@ -10,7 +10,7 @@ ingredients:
   - {qty: "about 1½", unit: "lbs.", item: "veal steak", note: "for 6 people"}
   - {item: "fine bread crumbs"}
   - {qty: "about ¼", unit: "tsp", item: "baking powder", note: "added to the bread crumbs"}
-  - {qty: "1", item: "egg", note: "'an egg', beaten with the water"}
+  - {qty: "1", item: "egg", note: "beaten with the water"}
   - {qty: "1", unit: "tbsp.", item: "water"}
   - {qty: "1", item: "cut clove of garlic"}
   - {qty: "¼", unit: "cup", item: "fat"}

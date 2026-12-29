@@ -16,10 +16,10 @@ ingredients:
   - {qty: "4", unit: "tsp.", item: "baking powder"}
   - {item: "eggs"}
   - {item: "sugar"}
-  - {item: "marg.", note: "margarine"}
+  - {item: "margarine"}
   - {item: "flavoring"}
   - {item: "flour"}
-  - {item: "B.P.", note: "baking powder"}
+  - {item: "baking powder"}
 steps:
   - "Beat eggs till light and fluffy."
   - "Add sugar gradually."

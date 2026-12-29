@@ -13,7 +13,7 @@ ingredients:
   - {qty: "1½", unit: "cups", item: "sugar", note: "sift together"}
   - {qty: "2½", unit: "tsp.", item: "baking powder", note: "sift together"}
   - {qty: "1", unit: "tsp.", item: "salt", note: "sift together"}
-  - {qty: "½", unit: "cup", item: "margerine", note: "'Then drop in'"}
+  - {qty: "½", unit: "cup", item: "margerine", note: "then drop in"}
   - {qty: "1", unit: "cup", item: "milk less 2 tbsp.", note: "2/3 of it goes in first, the remainder with the eggs"}
   - {qty: "1", unit: "tsp", item: "vanilla"}
   - {qty: "2", item: "eggs, unbeaten"}
