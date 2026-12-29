@@ -24,10 +24,10 @@ ingredients:
   - {qty: "1", unit: "qt.", item: "sour cherries with juice"}
   - {qty: "½", unit: "lb.", item: "broken nut meats"}
   - {qty: "2", unit: "T", item: "brandy", note: "to season the mincemeat when making the pie"}
-  - {item: "crust", note: "to line pans, plus upper crust; no recipe given"}
+  - {item: "crust", note: "to line pans, plus upper crust"}
 steps:
   - "Filling for about 5 pies."
-  - "2¼ quarts apples, sliced. Combine with the remaining ingredients as listed (list continues on the other side)."
+  - "2¼ quarts apples, sliced. Combine with the remaining ingredients as listed."
   - "Cook slowly for 2 hrs."
   - "Put up in jars."
   - "Line pans with crust."

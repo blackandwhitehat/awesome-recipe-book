@@ -10,20 +10,17 @@ source: "handwritten card"
 ingredients:
   - {qty: "2", unit: "sm can", item: "chicken"}
   - {qty: "1", unit: "sm can", item: "mushrooms"}
-  - {qty: "1", unit: "C.", item: "cream mushroom soup", note: "may mean can rather than cup"}
-  - {qty: "1", unit: "C", item: "cream chicken soup", note: "may mean can rather than cup"}
+  - {qty: "1", unit: "C.", item: "cream mushroom soup", note: "or 1 can"}
+  - {qty: "1", unit: "C", item: "cream chicken soup", note: "or 1 can"}
   - {qty: "1", unit: "sm can", item: "evap milk"}
   - {qty: "1", unit: "lg can", item: "Chinese noodles", note: "half mixed in, the rest on top"}
   - {qty: "1", unit: "sm can", item: "water chestnuts"}
-  - {item: "cheese", note: "no amount given"}
-  - {item: "bread crumbs", note: "no amount given"}
-  - {item: "cheese", note: "sprinkle on top; no amount given"}
-  - {item: "bread crumbs", note: "sprinkle on top; no amount given"}
+  - {item: "cheese", note: "sprinkle on top"}
+  - {item: "bread crumbs", note: "sprinkle on top"}
 steps:
   - "Mix together with half noodles."
   - "Put in dish."
-  - "Add rest of (continues on the back, p247)"
-  - "(continued from p246: add rest of) noodles - sprinkle with cheese + bread crumbs."
+  - "Add rest of noodles - sprinkle with cheese + bread crumbs."
   - "Bake 1 hr in 350 oven."
 unsure:
   - {text: "1 C. / 1 C", why: "the unit on the two soup lines is a capital C (the first with a period), which could mean cup or can; every other line spells out 'can'. The original does not settle it."}

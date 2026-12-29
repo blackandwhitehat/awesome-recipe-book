@@ -20,7 +20,7 @@ ingredients:
   - {qty: "4", unit: "cups", item: "rice stock or potato water"}
 steps:
   - "Cook potatoes till tender."
-  - "Render bacon and onion till golden brown. (over)"
+  - "Render bacon and onion till golden brown."
   - "Add to stock."
   - "Put clams in small pan, bring to boiling point, do not boil."
   - "Remove scum and chop fine, add to stock."

@@ -6,15 +6,15 @@ year: 1960
 course: cookies
 cuisine: [american]
 tags: []
-yield: "about 57 cookies (the number 57 is handwritten in pencil)"
-oven: "about 5-10 minutes in moderate oven (about 350')"
+yield: "about 57 cookies"
+oven: "about 5-10 minutes in moderate oven (about 350°)"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "¾", unit: "c.", item: "shortening", note: "(½ butter)"}
   - {qty: "1", unit: "cup", item: "dark brown sugar"}
   - {qty: "1", item: "egg", note: "add and beat well"}
   - {qty: "2¼", unit: "cups", item: "flour", note: "sift together with the next five items"}
-  - {qty: "[?1?]", unit: "tsp", item: "salt", note: "could be 1 or ¼ or ½"}
+  - {qty: "1", unit: "tsp", item: "salt"}
   - {qty: "1", unit: "tsp", item: "cinnamon"}
   - {qty: "1", unit: "tsp", item: "ginger"}
   - {qty: "1", unit: "tsp", item: "grd cloves", note: "(scant)"}
@@ -27,7 +27,7 @@ steps:
   - "Then sift together the flour, salt, cinnamon, ginger, ground cloves (scant) and baking soda (scant)."
   - "And alternate with ½ cup Brer Rabbit Molasses."
   - "Place in refrigerator for several hours."
-  - "Take up by teaspoonful, dip in sugar, place on greased cookie sheet, spreading out with tines of fork, and [handwritten: 2\" apart] Bake about 5-10 minutes in moderate oven (about 350)."
+  - "Take up by teaspoonful, dip in sugar, place on greased cookie sheet, spreading out with tines of fork, 2\" apart. Bake about 5-10 minutes in moderate oven (about 350)."
 handwritten:
   - {text: "2\" apart", what: "handwritten in pencil at the bottom left, under the last typed line ('cookie sheet, spreading out with tines of fork, and'); it adds the spacing of the cookies on the sheet"}
   - {text: "57", what: "handwritten in pencil in the blank space the typist left between 'Makes about' and 'cookies.'"}

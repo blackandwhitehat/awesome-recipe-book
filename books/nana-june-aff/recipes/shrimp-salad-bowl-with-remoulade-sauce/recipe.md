@@ -28,7 +28,6 @@ ingredients:
 steps:
   - "Arrange shrimp, etc. on salad greens and top with Remoulade sauce."
   - "Add tuft water cress for garnish."
-  - "See other side for sauce."
   - "Put mayonnaise in bowl."
   - "Mash garlic with salt, mix in all other ingredients except mayonnaise."
   - "When well mixed, stir into the mayonnaise, a small spoonful at a time."

@@ -12,8 +12,8 @@ ingredients:
   - {item: "salt + pepper"}
   - {qty: "1", item: "med onion", note: "sliced"}
   - {qty: "1", unit: "clove", item: "garlic", note: "minced"}
-  - {qty: "1", item: "gr. pepper", note: "sliced into rings; 'GR.' presumably green"}
-  - {qty: "1½", unit: "TSP.", item: "curry", note: "unit written with joined letters; see uncertain"}
+  - {qty: "1", item: "green pepper", note: "sliced into rings"}
+  - {qty: "1½", unit: "TSP.", item: "curry"}
   - {qty: "½", unit: "TSP", item: "thyme"}
   - {qty: "1", unit: "can (1 LB)", item: "stewed tomatoes"}
   - {qty: "3", unit: "TBL", item: "white raisins"}

@@ -3,11 +3,11 @@ title: "Penna Dutch Molasses Cakes"
 course: cakes
 cuisine: [pennsylvania-dutch]
 tags: []
-yield: "44-50 large (handwritten)"
+yield: "44-50 large"
 oven: "preheated 375° oven, about 10 minutes"
 source: "typed card with handwritten notes"
 ingredients:
-  - {qty: "1¼", unit: "cups", item: "light brown sugar", note: "the 4 underneath is clear"}
+  - {qty: "1¼", unit: "cups", item: "light brown sugar"}
   - {qty: "⅔", unit: "cups", item: "spry or crisco (half margarine)"}
   - {qty: "¾", unit: "cups", item: "New Orleans Molasses"}
   - {qty: "2½", unit: "level tsp", item: "baking soda"}
@@ -21,7 +21,7 @@ steps:
   - "Add salt to flour, add alternately with milk."
   - "Refrigerate overnight."
   - "Makes a soft dough."
-  - "Next day: By spoonfuls drop on buttered and floured cookie sheet (handwritten addition: 3 inches apart)."
+  - "Next day: By spoonfuls drop on buttered and floured cookie sheet, 3 inches apart."
   - "Flatten top with bottom of floured tumbler and brush lightly with beaten yolk of egg."
   - "Bake in preheated 375° oven for about 10 minutes."
   - "Cool on rack and keep stored in a tin can."

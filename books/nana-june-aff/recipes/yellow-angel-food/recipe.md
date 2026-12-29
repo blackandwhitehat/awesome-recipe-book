@@ -12,15 +12,15 @@ ingredients:
   - {qty: "½", unit: "tsp.", item: "salt", note: "beat together for ten minutes"}
   - {qty: "1½", unit: "cups", item: "sugar", note: "beat together for ten minutes"}
   - {qty: "2", unit: "tbsp.", item: "cold water", note: "beat together for ten minutes"}
-  - {qty: "½", unit: "cup", item: "hot water", note: "'Then add'"}
-  - {qty: "1½", unit: "cups", item: "flour", note: "fold in; '(cake flour preferred)'"}
+  - {qty: "½", unit: "cup", item: "hot water"}
+  - {qty: "1½", unit: "cups", item: "flour", note: "fold in; cake flour preferred"}
   - {qty: "½", unit: "tsp.", item: "baking powder", note: "fold in"}
   - {unit: "tsp.", item: "vanilla"}
   - {item: "beaten egg whites", note: "not beaten too dry"}
 steps:
   - "Beat together for ten minutes: 4 egg yolks, ½ tsp. salt, 1½ cups sugar, 2 tbsp. cold water."
   - "Then add ½ cup hot water."
-  - "Fold in: 1½ cups flour (cake flour preferred), ½ tsp. baking powder (handwritten: omit if Swansdown flour has it in), tsp. vanilla."
+  - "Fold in: 1½ cups flour (cake flour preferred), ½ tsp. baking powder (omit if Swansdown flour has it in), tsp. vanilla."
   - "Lastly, fold in beaten egg whites (not beaten too dry)."
   - "Bake one hour in slow oven - 300°. Angel food pan, ungreased."
   - "Turn upside down (over a bottle) till cool."

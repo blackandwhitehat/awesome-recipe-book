@@ -28,7 +28,6 @@ parts:
       - "Fold in ½ pint sour cream."
       - "Pour into ungreased tube pan - sprinkle with topping."
       - "Bake 55 minutes in 350° oven."
-      - "See other side for topping."
   - title: "Topping for Jewish Cake"
     ingredients:
       - {qty: "1", unit: "tsp.", item: "cinnamon", note: "topping"}

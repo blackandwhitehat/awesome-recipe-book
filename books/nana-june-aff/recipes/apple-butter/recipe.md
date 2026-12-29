@@ -8,16 +8,16 @@ tags: []
 oven: "Boil very slowly till apples are cooked up; simmer very slowly till proper thickness"
 source: "typed card"
 ingredients:
-  - {qty: "¼", unit: "peck", item: "Apples", note: "washed, pared, cored and quartered; quantities below are 'to each ¼ peck'"}
+  - {qty: "¼", unit: "peck", item: "Apples", note: "washed, pared, cored and quartered"}
   - {qty: "2", unit: "cups", item: "cider"}
   - {qty: "1", unit: "tsp", item: "ground cinnamon"}
   - {qty: "¼", unit: "tsp", item: "ground cloves"}
   - {qty: "1", unit: "tsp", item: "salt"}
-  - {qty: "½", unit: "tsp", item: "brown sugar", note: "see uncertain"}
+  - {qty: "½", unit: "tsp", item: "brown sugar"}
 steps:
   - "To each ¼ peck washed, pared, cored and quartered apples add 2 cups cider."
   - "Boil very slowly till apples are cooked up."
-  - "Then add 1 tsp ground cinnamon, ¼ tsp ground cloves, 1 tsp salt, ½ tsp brown sugar (units for the last three are ditto marks on the card)."
+  - "Then add 1 tsp ground cinnamon, ¼ tsp ground cloves, 1 tsp salt, ½ tsp brown sugar."
   - "Simmer very slowly, stirring continuously till proper thickness. (Should be quite thick.)"
   - "Can be put in earthen crocks in a cold place."
   - "Sugar is optional."

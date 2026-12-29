@@ -12,7 +12,7 @@ ingredients:
   - {item: "sherry", note: "uncertain reading (see uncertain)"}
   - {qty: "1", unit: "qt", item: "beef bouillon"}
   - {item: "bread", note: "slices, buttered and toasted in oven; 1 slice per cup"}
-  - {item: "cheese", note: "added on top of the bread; kind and amount not given"}
+  - {item: "cheese", note: "on top of the bread"}
 steps:
   - "Add onions + sherry on low fire."
   - "Add 1 qt beef bouillon."

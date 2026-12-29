@@ -8,13 +8,13 @@ source: "typed card with handwritten notes"
 ingredients:
   - {qty: "2", unit: "cups", item: "flour"}
   - {qty: "1/3", unit: "cup", item: "shortening"}
-  - {qty: "¼", unit: "tsp", item: "salt", note: "see uncertain"}
+  - {qty: "¼", unit: "tsp", item: "salt"}
   - {qty: "enough", item: "milk or cold chicken broth"}
-  - {item: "potatoes, thickly sliced", note: "from the method"}
-  - {item: "parsley, finely chopped", note: "from the method"}
+  - {item: "potatoes, thickly sliced"}
+  - {item: "parsley, finely chopped"}
 steps:
   - "Mix together with fingers in bowl the flour, shortening and salt."
-  - "Add enough milk or cold chicken broth (handwritten insertion) to make dough hold together."
+  - "Add enough milk or cold chicken broth to make dough hold together."
   - "Place on floured board and roll out as thin (or thinner) as pie crust. Cut into diamond shapes."
   - "When chicken is tender, remove it from broth, strain broth into clean pot, add thickly sliced potatoes, return chicken and when boiling add pot-pie one at a time, sprinkle all with finely chopped parsley, cook covered till dough is done 15-20 min."
 handwritten:

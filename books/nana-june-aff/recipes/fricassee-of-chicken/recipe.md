@@ -5,7 +5,7 @@ published_source: "Hotel Traymore, Atlantic City"
 course: poultry
 cuisine: [french]
 tags: []
-oven: "Boil sauce about 10 min (no oven temperature given)"
+oven: "Boil sauce about 10 min"
 source: "typed card"
 ingredients:
   - {qty: "1", item: "very tender spring chicken", note: "cut into pieces"}

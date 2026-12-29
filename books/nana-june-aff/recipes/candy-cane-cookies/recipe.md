@@ -12,13 +12,13 @@ ingredients:
   - {qty: "1", unit: "cup", item: "shortening", note: "half butter or margarine"}
   - {qty: "1", unit: "cup", item: "sifted confectioner's sugar"}
   - {qty: "1", item: "egg"}
-  - {qty: "1½", unit: "tsp.", item: "mint extract", note: "'almond' is crossed out by hand and 'MINT' written above it"}
+  - {qty: "1½", unit: "tsp.", item: "mint extract"}
   - {qty: "1", unit: "tsp.", item: "vanilla"}
   - {qty: "2½", unit: "c.", item: "flour"}
   - {qty: "½", unit: "tsp.", item: "red food coloring"}
   - {qty: "½", unit: "c.", item: "crushed peppermint candy"}
   - {qty: "½", unit: "c.", item: "granulated sugar"}
-  - {item: "salt", note: "mentioned only in the method on this side ('mix with salt')"}
+  - {item: "salt"}
 steps:
   - "Heat oven to 375."
   - "Mix shortening, egg, sugar and flavorings."

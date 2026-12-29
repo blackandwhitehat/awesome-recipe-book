@@ -5,17 +5,17 @@ attribution: "Rita"   # as written on the card
 course: cookies
 cuisine: [american]
 tags: []
-oven: "325', 15 min. or until firm"
+oven: "325°, 15 min. or until firm"
 source: "typed card"
 ingredients:
   - {qty: "⅔", unit: "C", item: "sweetened condensed milk"}
   - {qty: "1", unit: "t.", item: "rum extract"}
   - {qty: "9-10", unit: "oz.", item: "shredded coconut"}
   - {qty: "¼", unit: "t.", item: "ground ginger"}
-  - {qty: "½", item: "candied cherry", note: "garnish (½ candied cherry, per the method text)"}
+  - {qty: "½", item: "candied cherry", note: "garnish"}
 steps:
   - "Stir all above together."
-  - "Drop by [overstruck character] t. onto a cookie sheet lined with foil."
+  - "Drop by t. onto a cookie sheet lined with foil."
   - "Garnish with ½ candied cherry."
   - "Bake at 325, 15 min. or until firm."
 unsure:

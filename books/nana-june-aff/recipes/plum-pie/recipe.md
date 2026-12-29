@@ -4,16 +4,16 @@ course: pies-desserts
 cuisine: [american]
 tags: []
 yield: "9-inch pie"
-oven: "let stand about 15 minutes (no baking temperature or time on the card)"
+oven: "let stand about 15 minutes"
 source: "typed card"
 ingredients:
   - {qty: "3", unit: "tbsp", item: "quick cooking tapioca"}
-  - {qty: "1", unit: "c.", item: "gran. [granulated sugar]", note: "the second fraction is uncertain"}
+  - {qty: "1", unit: "c.", item: "gran. sugar", note: "or ½ c. gran. and ¼ c. firmly packed brown sugar"}
   - {qty: "¼", unit: "tsp", item: "salt"}
   - {qty: "a little", item: "cinnamon", note: "if desired"}
   - {qty: "3", unit: "cups", item: "sliced fresh plums"}
   - {qty: "1", unit: "tbsp", item: "butter or margarine"}
-  - {item: "pie shell (pastry for 9-inch pie pan, with top)", note: "implied by the method"}
+  - {item: "pie shell (pastry for 9-inch pie pan, with top)"}
 steps:
   - "Combine all ingredients and let stand about 15 minutes."
   - "Line 9-inch pie pan, trim at edge of rim."

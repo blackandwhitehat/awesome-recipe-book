@@ -21,9 +21,8 @@ ingredients:
 steps:
   - "Sift together flour, baking powder and salt."
   - "Cream butter and sugar and vanilla."
-  - "Add eggs, one at a time; (handwritten insertion: beat well and) stir in dry ingredients ½ at a time, alternating with milk."
-  - "Beat 2 min. (sentence continues on the back: 'medium speed')."
-  - "(continued from front: Beat 2 min.) medium speed."
+  - "Add eggs, one at a time; beat well and stir in dry ingredients ½ at a time, alternating with milk."
+  - "Beat 2 min. medium speed."
   - "Turn into buttered and floured loaf pan."
   - "Bake slowly (325°) for 60 or 70 minutes."
   - "Cool and turn out."

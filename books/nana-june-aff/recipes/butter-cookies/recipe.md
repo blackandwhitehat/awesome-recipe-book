@@ -3,21 +3,21 @@ title: "Butter Cookies"
 course: cookies
 cuisine: [american]
 tags: []
-oven: "400' oven for 6 minutes"
+oven: "400° oven for 6 minutes"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "1", unit: "C", item: "butter"}
   - {qty: "⅔", unit: "C", item: "sugar"}
   - {qty: "1", item: "egg"}
   - {qty: "2½", unit: "C", item: "flour"}
-  - {qty: "⅛", unit: "[?ts?]", item: "salt"}
+  - {qty: "⅛", unit: "tsp", item: "salt"}
   - {qty: "1", unit: "t.", item: "vanilla"}
 steps:
   - "Combine butter and sugar, add egg and mix."
   - "Add dry ingredients."
   - "Add vanilla."
   - "Bake 400 oven for 6 minutes."
-  - "Refrigerate. (handwritten addition after the last typed sentence; the card does not say at what point)"
+  - "Refrigerate."
 handwritten:
   - {text: "- Cookie Press", what: "handwritten in blue-green ink after the typed title"}
   - {text: "Refrigerate", what: "handwritten in blue ink after the last typed sentence ('oven for 6 minutes.')"}

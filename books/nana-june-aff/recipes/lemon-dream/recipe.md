@@ -12,7 +12,7 @@ ingredients:
   - {qty: "¼", unit: "lb.", item: "melted butter", note: "crust"}
   - {qty: "8", unit: "oz.", item: "cream cheese", note: "softened"}
   - {qty: "1", unit: "c.", item: "confectioners sugar"}
-  - {qty: "1", unit: "cup", item: "Cool Whip", note: "or 1½ cups, per the starred note"}
+  - {qty: "1", unit: "cup", item: "Cool Whip", note: "or 1½ cups"}
   - {qty: "2", unit: "pkgs.", item: "instant lemon pudding", note: "small packages"}
   - {qty: "3", unit: "c.", item: "milk"}
   - {qty: "2 to 3", unit: "cups", item: "Cool Whip", note: "for the top"}
@@ -22,7 +22,7 @@ steps:
   - "Bake for 20 min. at 350°."
   - "Soften 8 oz. cream cheese."
   - "Add 1 c. confectioners sugar; blend well."
-  - "Gradually add 1 cup Cool Whip (or 1½ cups) to mixture. (continues on back)"
+  - "Gradually add 1 cup Cool Whip (or 1½ cups) to mixture."
   - "Pour this into crust after it has cooled."
   - "Mix 2 pkgs. small instant lemon pudding with 3 c. of milk."
   - "Pour on top of cheese mixture."

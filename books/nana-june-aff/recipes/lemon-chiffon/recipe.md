@@ -13,7 +13,7 @@ ingredients:
   - {qty: "1", unit: "tsp", item: "grated lemon rind"}
   - {qty: "¾", unit: "c", item: "boiling water"}
   - {qty: "1½", unit: "c", item: "crushed ice"}
-  - {qty: "1", unit: "con.", item: "cool whip", note: "4 oz container; the back calls it 'topping'"}
+  - {qty: "1", unit: "con.", item: "cool whip", note: "4 oz container"}
   - {qty: "1½", unit: "c", item: "topping", note: "blended in with the ice; the rest is used as garnish"}
   - {item: "thin lemon slices", note: "garnish, if desired"}
 steps:

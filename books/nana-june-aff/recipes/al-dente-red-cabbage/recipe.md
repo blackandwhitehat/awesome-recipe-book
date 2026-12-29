@@ -18,7 +18,7 @@ ingredients:
   - {qty: "1", item: "small onion, chopped"}
 steps:
   - "If the cabbage is red, you don't need the apples; it will have plenty of taste by itself. If it is pink or pale, apples help the taste."
-  - "Core and shred the cabbage. (I eat the core raw — it tastes like a less watery radish.)"
+  - "Core and shred the cabbage. (I eat the core raw - it tastes like a less watery radish.)"
   - "Melt butter in a large pan, add cabbage, apples if used, and spices. Stir to mix."
   - "Add vinegar and wine. Bill says to get expensive wine vinegar; the cheap kind is too low in acid and won't work."
   - "Add brown sugar. Cook 10 minutes."

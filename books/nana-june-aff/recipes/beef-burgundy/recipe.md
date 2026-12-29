@@ -27,7 +27,7 @@ steps:
   - "Heat in skillet 3 tbs. bacon drippings. Add meat and brown."
   - "Remove meat from skillet."
   - "Stir in skillet 2 tbs. cooking sherry."
-  - "Add and cook until transparent 1½ c. chopped onions. (continues on back)"
+  - "Add and cook until transparent 1½ c. chopped onions."
   - "Blend in tomato paste mixture."
   - "Bring rapidly to boil, stirring constantly."
   - "Then stir in 1 cup Burgundy and 1 pot herb. (Or use pinch of thyme, marjoram, oregano, parsley and any other spice you want.)"

@@ -7,7 +7,7 @@ course: cookies
 cuisine: [american]
 tags: []
 yield: "40-45 3\" cookies"
-oven: "about 10 min. at 400' (typed); handwritten note beneath reads 300-350 (EWM)"
+oven: "about 10 min. at 400° (or 300-350°)"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "2", unit: "cups", item: "gran. sugar", note: "beat together"}
@@ -15,8 +15,8 @@ ingredients:
   - {qty: "2", item: "eggs"}
   - {qty: "1", unit: "tsp.", item: "salt"}
   - {qty: "1", unit: "tsp.", item: "vanilla"}
-  - {qty: "2", unit: "level tsp.", item: "baking soda", note: "'level' is underlined; dissolved in the sour milk or buttermilk"}
-  - {qty: "1", unit: "cup", item: "sour or buttermilk", note: "'buttermilk' is underlined"}
+  - {qty: "2", unit: "level tsp.", item: "baking soda", note: "dissolved in the sour milk or buttermilk"}
+  - {qty: "1", unit: "cup", item: "sour or buttermilk"}
   - {qty: "4", unit: "cups", item: "all-purpose flour"}
   - {item: "a little sugar (& cinnamon if desired)", note: "for sprinkling on top"}
 steps:
@@ -24,7 +24,7 @@ steps:
   - "Add 2 level tsp. baking soda dissolved in 1 cup sour or buttermilk."
   - "Then add 4 cups all-purpose flour."
   - "Beat well and drop by tsp. on greased and floured tin, sprinkling top with a little sugar (and cinnamon if desired)."
-  - "Bake about 10 min. at 400'."
+  - "Bake about 10 min. at 400° (or 300-350°)."
   - "Store in tin when cool. Will keep for week or more."
 handwritten:
   - {text: "300-350 (EWM)", what: "handwritten in green ink in the gap directly below the typed \"400'.\" (above the word 'cool'); appears to be an alternative oven temperature for the typed 400', initialed EWM"}

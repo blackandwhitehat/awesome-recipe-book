@@ -7,7 +7,7 @@ course: meat
 cuisine: [italian]
 tags: []
 yield: "Makes enough for 6 helpings"
-oven: "Bake in moderate oven (350') about 15 minutes or until cheese turns slightly brown; Cook 3 or 4 minutes; then cook slowly over low flame 40 min. till thick"
+oven: "Bake in moderate oven (350°) about 15 minutes or until cheese turns slightly brown; Cook 3 or 4 minutes; then cook slowly over low flame 40 min. till thick"
 source: "typed card"
 parts:
   - title: "Veal Parmigiana"

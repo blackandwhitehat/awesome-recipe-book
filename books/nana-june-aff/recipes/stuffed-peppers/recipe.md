@@ -16,7 +16,7 @@ ingredients:
 steps:
   - "Slaw cabbage fine, add a little salt and sugar and let stand while cutting tops and removing seeds from green or red sweet peppers."
   - "Place peppers in hot water for a few minutes to wilt slightly and avoid splitting while stuffing."
-  - "Then stuff tightly with slawed cabbage and place in liquor, prepared as for pickles (see other side) and proceed same as pickles."
+  - "Then stuff tightly with slawed cabbage and place in liquor, prepared as for pickles and proceed same as pickles."
 handwritten:
   - {text: "sweet", what: "the word 'sweet' in 'green or red sweet peppers' is underlined (typed underline)"}
 unsure:

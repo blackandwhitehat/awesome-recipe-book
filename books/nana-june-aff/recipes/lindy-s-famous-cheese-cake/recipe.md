@@ -23,8 +23,7 @@ ingredients:
   - {qty: "¼", unit: "c.", item: "heavy cream", note: "Cheese filling"}
 steps:
   - "Mix flour, sugar, lemon rind and vanilla in bowl."
-  - "Make a well in centre, add unbeaten egg yolk, shortening (sentence continues on the other side of the card)"
-  - "(continued from the front) and work mixture together with hands until it forms a ball."
+  - "Make a well in centre, add unbeaten egg yolk, shortening and work mixture together with hands until it forms a ball."
   - "Wrap in waxed paper and chill in refrigerator at least an hour."
   - "Start oven at 400F or mod. hot."
   - "Oil bottom of a 9\" spring-form pan."
@@ -42,7 +41,7 @@ steps:
   - "Assemble spring-form pan with baked crust on the bottom, and the unbaked pastry on the sides."
   - "Pour in cheese filling and bake 10 minutes at the high temperature."
   - "Then reduce heat to 200F (or very, very low) and bake 1 hour longer."
-  - "Cool on cake rack until completely cool. (over)"
+  - "Cool on cake rack until completely cool."
   - "Release sides of pan, remove, and serve cold without removing bottom of pan."
 as_written: |
   [front]

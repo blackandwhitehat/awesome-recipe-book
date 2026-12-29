@@ -9,20 +9,19 @@ yield: "Serves: 4"
 oven: "high heat to a rolling boil, then simmer slowly for 15 minutes; let cool 10 minutes; refrigerate at least 30 minutes"
 source: "handwritten card"
 ingredients:
-  - {qty: "1", unit: "C.", item: "Pathmark Quick Rice", note: "brand/type words are an uncertain reading"}
+  - {qty: "1", unit: "C.", item: "Pathmark Quick Rice"}
   - {qty: "2½", unit: "C", item: "milk"}
   - {qty: "⅓", unit: "C", item: "sugar"}
   - {qty: "¼", unit: "C", item: "raisins"}
   - {qty: "¼", unit: "tsp", item: "salt"}
   - {qty: "¼", unit: "tsp", item: "cinnamon"}
-  - {qty: "2", item: "whole eggs, slightly beaten", note: "named only in the method on this side"}
-  - {qty: "½", unit: "tsp", item: "vanilla", note: "named only in the method on this side"}
-  - {item: "nutmeg", note: "to sprinkle; no quantity"}
+  - {qty: "2", item: "whole eggs, slightly beaten"}
+  - {qty: "½", unit: "tsp", item: "vanilla"}
+  - {item: "nutmeg", note: "to sprinkle"}
 steps:
   - "Combine rice, milk, sugar, raisins, salt and cinnamon in sauce pan."
   - "Cook, stirring occasionally, over high heat until it reaches rolling boil."
-  - "Reduce heat and simmer slowly for 15 minutes, (sentence continues on the back of the card, photo p068)"
-  - "(continued from the front, which ends 'simmer slowly for 15 minutes,') stirring occasionally."
+  - "Reduce heat and simmer slowly for 15 minutes, stirring occasionally."
   - "Slowly pour hot mixture into 2 slightly beaten whole eggs, beating constantly."
   - "Add ½ tsp vanilla."
   - "Sprinkle with nutmeg and let cool 10 minutes."

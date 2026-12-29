@@ -6,12 +6,12 @@ tags: []
 source: "typed card"
 ingredients:
   - {qty: "4", unit: "ears", item: "fresh corn"}
-  - {qty: "2", item: "eggs", note: "separated in the method (yolks and whites used separately)"}
-  - {qty: "¼ (scant)", unit: "tsp.", item: "salt", note: "see uncertain"}
+  - {qty: "2", item: "eggs", note: "separated"}
+  - {qty: "¼ (scant)", unit: "tsp.", item: "salt"}
   - {qty: "½", unit: "tsp.", item: "sugar"}
   - {qty: "dash", item: "white pepper"}
-  - {qty: "a scant", unit: "tbsp.", item: "flour", note: "optional: 'If corn is very milky, a scant tbsp. flour may be added - better without addition of flour'"}
-  - {qty: "a little", item: "milk", note: "only 'if necessary'"}
+  - {qty: "a scant", unit: "tbsp.", item: "flour", note: "optional: if corn is very milky, a scant tbsp. flour may be added - better without addition of flour"}
+  - {qty: "a little", item: "milk", note: "if necessary"}
 steps:
   - "Cut down centre of each kernel of corn with sharp knife, then with back of knife, scrape out all possible pulp."
   - "Beat egg yolks enough to mix well, stir into corn pulp (& milk if necessary to use a little milk) together with seasonings."

@@ -22,7 +22,6 @@ steps:
   - "Cover chicken with boiling water, simmer gently till tender, salting to taste when simmering starts."
   - "Cool chicken in broth, then remove and cut in fine strips; return bones and skin to broth and simmer till only 2 cups of broth remain."
   - "Strain and set aside."
-  - "(Over)"
   - "Saute mushrooms in half the butter over low flame till soft and slightly browned."
   - "Cook spaghetti in rapidly boiling water till tender; drain and keep warm."
   - "Blend balance of butter and flour in saucepan, gradually add chicken broth, stirring till smooth and thickened."

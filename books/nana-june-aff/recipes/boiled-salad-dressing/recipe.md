@@ -10,12 +10,12 @@ ingredients:
   - {qty: "dash", item: "salt"}
   - {qty: "2", item: "eggs", note: "beaten"}
   - {qty: "1", unit: "tsp", item: "butter"}
-  - {qty: "about 1", unit: "tsp.", item: "mustard"}
+  - {qty: "about 1", unit: "tsp.", item: "dry mustard"}
   - {item: "thick cream", note: "to blend for serving"}
 steps:
   - "In top of double boiler put 1 cup vinegar, 1 cup sugar, dash of salt."
   - "Beat 2 eggs and add to vinegar and sugar."
-  - "Rub into 1 tsp butter about 1 tsp. 'cry' [dry?] mustard and add to above when it has thickened."
+  - "Rub into 1 tsp butter about 1 tsp. dry mustard and add to above when it has thickened."
   - "Add thick cream to blend for serving."
 unsure:
   - {text: "about 1 tsp. cry mustard", why: "the first letter of this 'tsp.' is overtyped (a 't' struck over another character), so the typist corrected it; it reads 'tsp.' but the underlying letter cannot be made out. Quantity '1' is clear."}

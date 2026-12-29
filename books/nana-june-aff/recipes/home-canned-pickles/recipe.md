@@ -5,7 +5,7 @@ attribution: "Mother Malehorn"   # as written on the card
 course: pickles-preserves
 cuisine: [american]
 tags: []
-oven: "slow fire till pickles are heated thru, then bring to boiling point; handwritten note '10-15 min'"
+oven: "slow fire 10-15 min, till pickles are heated thru, then bring to boiling point"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "1", unit: "qt.", item: "vinegar"}
@@ -19,7 +19,6 @@ steps:
   - "Place in a large vessel cold: 1 qt. vinegar, 1 qt. water, 7 tbsp. sugar, 2 scant tsp. salt, dash pepper."
   - "Add pickles, place on slow fire, till pickles are heated through; then bring to boiling point."
   - "Seal in sterilized, hot jars, adding a few celery leaves on top if desired."
-  - "See other side for stuffed peppers."
 handwritten:
   - {text: "10-15 min", what: "handwritten in pencil at the right margin, level with 'dash pepper' and just above the line 'Add pickles, place on slow fire, till pickles are'; apparently the time on the slow fire"}
   - {text: "(curved red/brown pen or pencil mark)", what: "a short curved reddish mark under the word 'slow' / above 'to' in 'bring to boiling point'; may be a stray mark or an emphasis mark, not a word"}

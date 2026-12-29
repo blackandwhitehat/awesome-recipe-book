@@ -14,14 +14,13 @@ ingredients:
   - {qty: "3", unit: "tbsp", item: "lemon juice"}
   - {qty: "2", unit: "tbsp", item: "cornstarch"}
   - {qty: "1", unit: "tsp", item: "lemon extract"}
-  - {qty: "3", unit: "tbsp", item: "water", note: "from the method, to dissolve the cornstarch"}
-  - {item: "pastry", note: "to line the pan and for lattice strips on top; no amount or recipe given"}
+  - {qty: "3", unit: "tbsp", item: "water", note: "to dissolve the cornstarch"}
+  - {item: "pastry", note: "to line the pan and for lattice strips on top"}
 steps:
   - "Cook above (except cornstarch and extract) for 5 minutes."
   - "Dissolve cornstarch in 3 tbsp water, add to raisin mixture and cook 5 minutes."
   - "Remove from fire and add lemon extract."
-  - "Cool. (handwritten addition)"
-  - "(over)"
+  - "Cool."
   - "Pour into pastry lined pan, top with pastry strips, lattice fashion, and bake 25 minutes in a hot oven (425°)."
 handwritten:
   - {text: "cool.", what: "handwritten in pencil at the end of the last method line, after 'add lemon extract.'; an added step"}

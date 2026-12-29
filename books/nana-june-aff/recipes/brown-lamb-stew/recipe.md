@@ -1,6 +1,6 @@
 ---
 title: "Brown Lamb Stew"
-attribution: "julia Childs - Dec. [?1964?]"   # as written on the card
+attribution: "Julia Childs, Dec. 1964"   # as written on the card
 published_source: "Julia Child"
 year: 1964
 course: meat
@@ -18,7 +18,7 @@ ingredients:
   - {item: "salt & pepper", note: "to taste"}
   - {qty: "½", unit: "tsp", item: "rosemary"}
   - {qty: "1", item: "bay leaf"}
-  - {unit: "clove", item: "garlic", note: "'and clove of garlic', no number given"}
+  - {unit: "clove", item: "garlic"}
   - {item: "potatoes", note: "cut in pieces"}
   - {item: "turnips", note: "cut in pieces"}
   - {item: "carrots", note: "cut in strips"}
@@ -28,7 +28,7 @@ steps:
   - "Sprinkle 2 tbsp sugar over meat and stir till caramelized, in skillet."
   - "Remove meat to casserole, sprinkle with flour."
   - "Add about 2 cups bullion or beef stock to skillet, stirring well and bringing it to a boil."
-  - "Squeeze juice from 1 or 2 tomatoes, then cut them up and add to stock; add salt and pepper to taste; then add stock to meat in casserole to almost cover meat, then add rosemary (quantity uncertain, see uncertain), 1 bay leaf and clove of garlic."
+  - "Squeeze juice from 1 or 2 tomatoes, then cut them up and add to stock; add salt and pepper to taste; then add stock to meat in casserole to almost cover meat, then add ½ tsp rosemary, 1 bay leaf and clove of garlic."
   - "Simmer for 1 hour."
   - "Then add potatoes and turnips cut in pieces and carrots cut in strips, also add small onions; cover and cook slowly 1 hour longer."
 handwritten:

@@ -5,23 +5,22 @@ attribution: "Jessie"   # as written on the card
 course: cakes
 cuisine: [american]
 tags: []
-oven: "Preheat oven to 325°; Bake 1½ hr.; then oven off, let cake set 20 min. (temperature, 325', is on the front)"
+oven: "Preheat oven to 325°; Bake 1½ hr.; then oven off, let cake set 20 min."
 source: "typed card"
 ingredients:
-  - {item: "butter", note: "for buttering the 8 by 3 inch metal cake pan; no quantity"}
-  - {item: "graham cracker crumbs", note: "to dust the pan; no quantity"}
+  - {item: "butter", note: "for buttering the 8 by 3 inch metal cake pan"}
+  - {item: "graham cracker crumbs", note: "to dust the pan"}
   - {qty: "2", unit: "lbs.", item: "cream cheese"}
   - {qty: "1¾", unit: "C", item: "sugar"}
   - {qty: "4", item: "eggs"}
-  - {item: "juice 1 lemon", note: "right-hand column"}
-  - {item: "grated rind 1 lemon", note: "right-hand column"}
-  - {qty: "1", unit: "t.", item: "vanilla", note: "right-hand column"}
+  - {item: "juice 1 lemon"}
+  - {item: "grated rind 1 lemon"}
+  - {qty: "1", unit: "t.", item: "vanilla"}
 steps:
   - "Preheat oven to 325°."
   - "Butter 8 by 3 inch metal cake pan. Dust with graham cracker crumbs."
   - "Combine all ingredients in mixing bowl and beat until batter is smooth."
-  - "Turn batter into prepared pan and place in larger pan (sentence continues on the back)."
-  - "(continued from front: place in larger pan) with ½ inch water."
+  - "Turn batter into prepared pan and place in larger pan with ½ inch water."
   - "Bake 1½ hr."
   - "Turn off oven and let cake set for 20 min."
   - "Remove from oven and place on rack."

@@ -9,14 +9,14 @@ yield: "10 to 14 lb cake"
 oven: "slow oven, at least one hour and forty five minutes"
 source: "typed card with handwritten notes"
 ingredients:
-  - {qty: "a little", item: "brandy", note: "mentioned only in the method on this side"}
+  - {qty: "a little", item: "brandy"}
   - {qty: "1", unit: "cup", item: "butter"}
   - {qty: "1", unit: "cup", item: "sugar"}
   - {qty: "1", unit: "cup", item: "molasses"}
   - {qty: "1", unit: "cup", item: "buttermilk"}
   - {qty: "½", unit: "cup", item: "\"made\" coffee"}
   - {qty: "2", item: "eggs"}
-  - {qty: "2", unit: "tsp.", item: "bk. soda", note: "dissolved in the ½ cup boiling water on the next line"}
+  - {qty: "2", unit: "tsp.", item: "bk. soda", note: "dissolved in the ½ cup boiling water"}
   - {qty: "½", unit: "cup", item: "boiling water", note: "for dissolving the soda"}
   - {qty: "2", unit: "tsp.", item: "cinnamon"}
   - {qty: "1", unit: "tsp.", item: "ground cloves"}
@@ -30,11 +30,10 @@ ingredients:
   - {qty: "1", unit: "cup", item: "grape jelly"}
   - {qty: "6", unit: "cup", item: "flour"}
 steps:
-  - "See other side for ingredients."
   - "Cut up fine all ingredients, blanch and peel nuts, add a little brandy."
   - "Bake at least one hour and forty five minutes in slow oven."
   - "Will make 10 to 14 lb cake."
-  - "Note on card: [Apricots - struck out], pineapple and cherries can be substituted for 1 lb. of the raisins for a more colorful cake. (Pencil addition: dates.)"
+  - "Pineapple, cherries and dates can be substituted for 1 lb. of the raisins for a more colorful cake."
 handwritten:
   - {text: "(circle)", what: "pencil circle/bracket drawn around the typed line '2 lbs raisins'"}
   - {text: "(or [?walnuts?]", what: "pencil handwriting after the typed '½ \" almonds' line, opening parenthesis with no closing one; offers an alternative to the almonds"}

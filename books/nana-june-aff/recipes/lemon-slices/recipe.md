@@ -3,7 +3,7 @@ title: "Lemon Slices"
 course: cookies
 cuisine: [american]
 tags: []
-oven: "10-12 min. until lightly brown at 375'"
+oven: "10-12 min. until lightly brown at 375°"
 source: "typed card"
 ingredients:
   - {qty: "½", unit: "C", item: "butter"}
@@ -15,10 +15,8 @@ ingredients:
   - {qty: "1", unit: "t.", item: "baking powder"}
   - {qty: "⅛", unit: "t", item: "salt"}
   - {qty: "⅛", unit: "t.", item: "nutmeg"}
-  - {item: "egg white, unbeaten", note: "for brushing (see back)"}
-  - {item: "slivered nuts", note: "for sprinkling (see back)"}
-  - {item: "unbeaten egg white", note: "for brushing"}
-  - {item: "nuts", note: "for sprinkling"}
+  - {item: "egg white, unbeaten", note: "for brushing"}
+  - {item: "slivered nuts", note: "for sprinkling"}
 steps:
   - "Beat butter, add sugar and beat till light."
   - "Add lemon peel, lemon juice and egg. Beat."

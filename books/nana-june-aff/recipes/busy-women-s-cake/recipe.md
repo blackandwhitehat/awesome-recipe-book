@@ -15,7 +15,7 @@ ingredients:
   - {qty: "2", item: "eggs"}
   - {qty: "¾", unit: "c.", item: "oil"}
   - {qty: "¾", unit: "c.", item: "nuts", note: "sprinkled on top"}
-  - {qty: "1", unit: "can", item: "pie filling", note: "flavor and can size not given"}
+  - {qty: "1", unit: "can", item: "pie filling"}
 steps:
   - "Combine all ing. except nuts and pie filling."
   - "Blend well."

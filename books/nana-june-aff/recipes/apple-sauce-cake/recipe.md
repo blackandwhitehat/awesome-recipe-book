@@ -3,7 +3,7 @@ title: "Apple Sauce Cake"
 course: cakes
 cuisine: [american]
 tags: []
-oven: "350°, 'for hr.' (the number of hours is not legible, probably 1)"
+oven: "350°, 1 hr."
 source: "handwritten card"
 ingredients:
   - {qty: "2¾", unit: "C", item: "flour"}
@@ -21,8 +21,8 @@ ingredients:
   - {qty: "1", unit: "C", item: "10 x sugar", note: "confectioners' sugar, for the drizzle"}
   - {qty: "1-2", unit: "Tb", item: "lemon juice", note: "for the drizzle"}
   - {qty: "1", unit: "Tsp", item: "grated rind", note: "lemon rind, for the drizzle"}
-  - {item: "eggs", note: "not in the ingredient list"}
-  - {item: "salt", note: "not in the ingredient list"}
+  - {item: "eggs"}
+  - {item: "salt"}
 steps:
   - "Measure flour - add b. powder, soda, salt & spices & sift."
   - "Cream shortening."
@@ -30,7 +30,7 @@ steps:
   - "Combine nuts, raisins, dates; stir into flour."
   - "Add sm amts of flour mixture alternately with apple sauce to mixture."
   - "Pour into greased pan."
-  - "Bake in 350° for hr."
+  - "Bake in 350° for 1 hr."
   - "Cool 10 min - turn out."
   - "Mix 10 x sugar with lemon juice & rind - drizzle over top of cake."
 unsure:

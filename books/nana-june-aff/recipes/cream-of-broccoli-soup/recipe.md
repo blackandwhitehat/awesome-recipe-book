@@ -12,7 +12,7 @@ ingredients:
   - {qty: "6", item: "chicken bouillon cubes"}
   - {qty: "8 oz", unit: "pkg", item: "noodles"}
   - {qty: "1", unit: "tsp.", item: "salt"}
-  - {qty: "2", unit: "pkgs", item: "chop broccoli", note: "thawed; package size not given"}
+  - {qty: "2", unit: "pkgs", item: "chop broccoli", note: "thawed"}
   - {qty: "½", unit: "tsp.", item: "garlic powder"}
   - {qty: "6", unit: "c.", item: "milk"}
   - {qty: "1", unit: "lb.", item: "velvetta cheese", note: "cubed"}

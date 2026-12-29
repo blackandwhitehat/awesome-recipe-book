@@ -9,22 +9,22 @@ tags: []
 oven: "cover, simmer 5 minutes"
 source: "typed card"
 ingredients:
-  - {unit: "\"2 can", item: "pineapple chunks", note: "syrup drained and used below. See uncertain."}
-  - {qty: "1 2", unit: "tbsp", item: "butter"}
+  - {unit: "#2 can", item: "pineapple chunks", note: "syrup drained and used below"}
+  - {qty: "1-2", unit: "tbsp", item: "butter"}
   - {qty: "⅓", unit: "c.", item: "pineapple syrup", note: "added to the simmering chunks"}
   - {qty: "2", unit: "cups", item: "green peppers"}
   - {qty: "1", unit: "lb.", item: "cleaned shrimp"}
   - {qty: "⅓", unit: "c.", item: "pineapple syrup", note: "second amount, mixed with the cornstarch"}
   - {qty: "2", unit: "tbsp", item: "cornstarch"}
-  - {qty: "1", item: "chicken bullion cube"}
+  - {qty: "1", item: "chicken bouillon cube"}
   - {qty: "1", unit: "c.", item: "boiling water"}
   - {qty: "2", unit: "tbsp", item: "soy sauce"}
   - {qty: "2", unit: "tbsp", item: "vinegar"}
   - {qty: "⅓", unit: "c", item: "sugar"}
   - {item: "salt & pepper", note: "to taste"}
 steps:
-  - "Drain syrup from \"2 can pineapple chunks."
-  - "Simmer chunks [?1 2?] tbsp butter, then add 1/3 c. pineapple syrup, 2 cups green peppers, but [cut] in strips, 1 lb. cleaned shrimp; cover, simmer 5 minutes."
+  - "Drain syrup from #2 can pineapple chunks."
+  - "Simmer chunks in 1-2 tbsp butter, then add 1/3 c. pineapple syrup, 2 cups green peppers, cut in strips, 1 lb. cleaned shrimp; cover, simmer 5 minutes."
   - "Meanwhile mix 1/3 c. pineapple syrup and 2 tbsp cornstarch."
   - "Dissolve 1 chicken bouillon cube in 1 c. boiling water."
   - "Add to pineapple, shrimp and peppers, stirring constantly."

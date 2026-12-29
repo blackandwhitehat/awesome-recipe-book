@@ -10,13 +10,13 @@ ingredients:
   - {qty: "½", item: "onion", note: "in fat"}
   - {qty: "½", unit: "C", item: "vinegar"}
   - {item: "sugar", note: "to taste"}
-  - {item: "H.B. egg", note: "'H.B.' presumably hard-boiled"}
+  - {item: "hard-boiled egg"}
   - {item: "lettuce"}
 steps:
   - "5-6 pieces bacon."
   - "½ onion in fat."
   - "Add ½ C vinegar, sugar to taste."
-  - "Add H.B. egg, bacon to lettuce, then dressing."
+  - "Add hard-boiled egg, bacon to lettuce, then dressing."
 handwritten:
   - {text: "(crossed-out word)", what: "a short word between 'EGG' and 'BACON' in the last sentence is scribbled out by the writer (possibly 'TO' or '&')"}
 unsure:

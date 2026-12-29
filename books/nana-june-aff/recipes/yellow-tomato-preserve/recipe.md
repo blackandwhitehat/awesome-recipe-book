@@ -16,8 +16,7 @@ ingredients:
 steps:
   - "Wash and dry tomatoes, cut a thin slice from blossom end; gently press out seeds."
   - "If tomatoes are very firm - and they should be - use a knife to help remove the seeds."
-  - "Put tomatoes in preserving kettle (over; continues on the back)."
-  - "(Put tomatoes in preserving kettle,) sprinkle the sugar and salt over top and put over slow fire until sugar is dissolved; then boil slowly 40 minutes."
+  - "Put tomatoes in preserving kettle, sprinkle the sugar and salt over top and put over slow fire until sugar is dissolved; then boil slowly 40 minutes."
   - "Wash and cut lemon in thin slices, remove seeds, add to tomatoes together with ginger which has been cut into small pieces, boil 10 min. longer."
   - "Put into sterilized jars, adjust rubbers which have been dipped in boiling water, put on sterilized lid and when cold, store in cool, dark place."
 as_written: |

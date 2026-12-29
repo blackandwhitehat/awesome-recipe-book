@@ -3,24 +3,23 @@ title: "Apple Brown Betty (handwritten)"
 course: puddings
 cuisine: [american]
 tags: []
-oven: "cover and bake 20 min, then uncover and bake 15 min (no oven temperature given)"
+oven: "cover and bake 20 min, then uncover and bake 15 min"
 source: "handwritten card"
 ingredients:
   - {qty: "2", unit: "C", item: "fresh bread crumbs"}
-  - {qty: "3/4", unit: "C", item: "bran", note: "written as 3/4"}
+  - {qty: "3/4", unit: "C", item: "bran"}
   - {qty: "⅓", unit: "C", item: "butter"}
   - {qty: "6", unit: "C", item: "sliced apples"}
   - {qty: "½", unit: "C", item: "honey"}
   - {qty: "¼", unit: "C", item: "water"}
   - {qty: "1", unit: "t.", item: "cinnamon"}
   - {qty: "1", unit: "t.", item: "grated lemon peel"}
-  - {item: "Juice of 1 lemon", note: "half is used in the apple mix, the rest poured over the top (see back)"}
-  - {qty: "1", unit: "T.", item: "butter", note: "second butter entry, in the right-hand column"}
+  - {item: "Juice of 1 lemon", note: "half is used in the apple mix, the rest poured over the top"}
+  - {qty: "1", unit: "T.", item: "butter", note: "to dot the top"}
 steps:
   - "Combine bread crumbs, bran and butter."
   - "Mix apples, honey, water, cinnamon, lemon peel and ½ lemon juice."
-  - "In (sentence continues on the back of the card, photo p064)"
-  - "(continued from the front, which ends 'In') buttered 2-quart casserole layer ⅓ bread crumb mixture, then half of apple mix."
+  - "In buttered 2-quart casserole layer ⅓ bread crumb mixture, then half of apple mix."
   - "Repeat layers, then cover with bread crumbs."
   - "Pour over remaining lemon juice and dot with butter."
   - "Cover and bake 20 min, then uncover and bake 15 min."

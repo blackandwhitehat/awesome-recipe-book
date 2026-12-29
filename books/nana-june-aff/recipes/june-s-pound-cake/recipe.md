@@ -20,8 +20,7 @@ steps:
   - "Add egg yolks and rind; beat well."
   - "Add 2 c. of the flour alternately with milk, add rest of flour that has been sifted with baking powder."
   - "Beat egg whites until stiff and fold into cake batter."
-  - "Bake in (continues on the back)."
-  - "(continued from front: Bake in) ungreased tube pan 45 minutes at 350°, increase to 400° for 15 minutes longer."
+  - "Bake in ungreased tube pan 45 minutes at 350°, increase to 400° for 15 minutes longer."
   - "Cool 5 minutes and remove from pan."
   - "Thick batter. Run tip of knife thru top to form ridge which will develop when baked."
 handwritten:

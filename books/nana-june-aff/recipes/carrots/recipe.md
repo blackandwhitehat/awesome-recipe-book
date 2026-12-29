@@ -8,14 +8,14 @@ source: "handwritten card"
 ingredients:
   - {item: "carrots"}
   - {item: "water", note: "for boiling"}
-  - {qty: "approx 2", item: "orange juice", note: "see uncertain"}
+  - {qty: "approx 2", item: "orange juice"}
   - {qty: "approx ½", unit: "cup", item: "sugar"}
   - {qty: "approx ½", unit: "stick", item: "butter"}
-  - {item: "parsley flakes", note: "written 'parley flakes'"}
-  - {qty: "approx ¼", unit: "cup", item: "sugar", note: "'another' -- a second addition of sugar"}
+  - {item: "parsley flakes"}
+  - {qty: "approx ¼", unit: "cup", item: "sugar", note: "a second addition of sugar"}
 steps:
   - "Carrots - boil high heat in water."
-  - "Add: orange juice approx [2], sugar approx ½ cup. Continue to boil."
+  - "Add: orange juice approx 2, sugar approx ½ cup. Continue to boil."
   - "Add: butter approx ½ stick. Continue to boil."
   - "Add: parsley flakes, another approx ¼ cup sugar."
   - "Boil until juice is thickened, sm. amt."

@@ -29,7 +29,7 @@ steps:
   - "Cut into 8 equal pie wedges."
   - "Place on ungreased cookie sheet."
   - "Brush with egg and bake for 10 to 20 minutes, or until light brown."
-  - "Tip: Try using raisins, currants, cherries or even dried apricots in place of cranberries, or a combination of all for [text cut off]."
+  - "Tip: Try using raisins, currants, cherries or even dried apricots in place of cranberries, or a combination of all."
 handwritten:
   - {text: "FOR JOE -", what: "handwritten in pen in block capitals on the white margin below the printed recipe; the copy was evidently set aside for someone named Joe"}
 unsure:

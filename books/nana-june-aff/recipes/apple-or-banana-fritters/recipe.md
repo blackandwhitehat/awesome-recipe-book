@@ -3,7 +3,7 @@ title: "Apple or Banana Fritters"
 course: pies-desserts
 cuisine: [american]
 tags: []
-oven: "salad oil at 375' for 3 [of/or] 4 minutes"
+oven: "salad oil at 375° for 3 or 4 minutes"
 source: "typed card"
 ingredients:
   - {qty: "1", unit: "cup", item: "flour", note: "sift together"}
@@ -26,7 +26,7 @@ steps:
   - "Beat with rotary beater: 2 eggs, ½ c. milk, 1 tsp. salad oil, ½ tsp. vanilla, 1 tsp. grated lemon rind."
   - "Then add flour mixture."
   - "Slice apples in ½ inch rings, roll in flour, shake off excess."
-  - "Dip in batter and fry in 2 inches of salad oil at 375 for 3 [of/or] 4 minutes."
+  - "Dip in batter and fry in 2 inches of salad oil at 375 for 3 or 4 minutes."
   - "Banana: Slice in diagonal ½ inch chunks, sprinkle with lemon juice, roll in flour & nutmeg, shake off excess & dip in batter. Fry as for apples."
 handwritten:
   - {text: "w", what: "letter added above the typed word 'seet' with a caret mark below it, correcting 'seet' to 'sweet' in 'Basic sweet batter'"}

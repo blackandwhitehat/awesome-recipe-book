@@ -7,7 +7,7 @@ yield: "Makes 3 pints"
 oven: "soak overnight; cook until tender; heat sugar & vinegar to boiling; Cook, uncovered until transparent, about 45 minutes"
 source: "typed card"
 ingredients:
-  - {qty: "3", unit: "lbs.", item: "prepared watermelon rind", note: "(firm, not over-ripe"}
+  - {qty: "3", unit: "lbs.", item: "prepared watermelon rind", note: "firm, not over-ripe"}
   - {qty: "2", unit: "lbs.", item: "granulated sugar"}
   - {qty: "2", unit: "c.", item: "distilled white vinegar"}
   - {qty: "6", unit: "3-inch sticks", item: "cinnamon"}
@@ -20,8 +20,7 @@ steps:
   - "Soak overnight in salt water (3 tbsp. per quart water)."
   - "Drain. Cover with fresh water and cook until tender."
   - "Drain. Heat sugar and vinegar to boiling."
-  - "Add spices (continues on the back of the card)."
-  - "(Add spices) tied in cheesecloth bag [word partly faded on the card]."
+  - "Add spices tied in cheesecloth bag."
   - "Add rind. Cook, uncovered, until transparent, about 45 minutes."
   - "Remove spice bag."
   - "Quickly pack one hot sterilized jar at a time. Fill to ⅛ inch from top."

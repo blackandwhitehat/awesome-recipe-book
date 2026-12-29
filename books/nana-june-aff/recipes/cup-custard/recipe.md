@@ -25,7 +25,7 @@ parts:
       - "Set cups in pan (2-2½ inches deep). Pour hot water around cups to depth of 1 inch."
       - "Slide pan into slow oven (300 F.)."
       - "Bake about 30-35 min. until sharp pointed knife inserted in center comes out clean."
-      - "Remove cups from hot water as soon as custard is done. (over)"
+      - "Remove cups from hot water as soon as custard is done."
   - title: "Things to Remember in Baking Custards"
     ingredients: []
     steps:

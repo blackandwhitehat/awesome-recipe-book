@@ -4,13 +4,13 @@ title_supplied: true   # the card has no title; this describes it
 course: cookies
 cuisine: [american]
 tags: []
-oven: "375° / 10\" (from the pencil note on the last line; the mark after 10 is a double tick, with no word saying minutes)"
+oven: "375°, 10 minutes"
 source: "handwritten card"
 ingredients:
-  - {qty: "½", unit: "lb", item: "butter", note: "bracketed with the next three items: cream"}
-  - {qty: "½", unit: "lb", item: "oleo", note: "bracketed: cream"}
-  - {qty: "1", unit: "lg.", item: "cream cheese", note: "bracketed: cream"}
-  - {qty: "2", item: "eggs", note: "bracketed: cream"}
+  - {qty: "½", unit: "lb", item: "butter", note: "cream"}
+  - {qty: "½", unit: "lb", item: "oleo", note: "cream"}
+  - {qty: "1", unit: "lg.", item: "cream cheese", note: "cream"}
+  - {qty: "2", item: "eggs", note: "cream"}
   - {qty: "4", unit: "cups", item: "flour", note: "blend in"}
   - {item: "gran. sugar", note: "for rolling"}
 steps:
@@ -18,7 +18,7 @@ steps:
   - "Blend in 4 cups flour."
   - "Refrigerate dough for 1 hr."
   - "Roll in gran. sugar."
-  - "[pencil note, different hand:] Baker's [stuffing?] / 375° / 10\""
+  - "Baker's stuffing - 375° - 10 minutes."
 handwritten:
   - {text: "Roll (crossed out)", what: "a word, apparently 'Roll', written at the start of the third section and heavily crossed out before 'Refrigerate dough for 1 hr.'"}
   - {text: "BAKER'S [?STUFFING?] / 375° / 10\"", what: "added in pencil block capitals along the bottom edge, in a different hand from the ink script above (it resembles the capitals on the Waverly Crackers sheet,; the 375° and 10\" are stacked to the right of a slash"}

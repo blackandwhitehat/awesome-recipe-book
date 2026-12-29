@@ -6,7 +6,7 @@ year: 1950
 course: cookies
 cuisine: [american]
 tags: []
-oven: "about 10 min. at 400' as typed; '400' is struck through by hand and '300-350°' handwritten beneath in green ink"
+oven: "about 10 min. at 300-350°"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "1", unit: "cup", item: "Crisco"}
@@ -24,9 +24,9 @@ steps:
   - "Sift before measuring 4 cups flour; add 1 tsp. salt."
   - "Mix all together, adding about 1 tsp. (fresh) lemon juice."
   - "Drop by tsp. on ungreased cookie sheet about 4\" apart, sprinkle each cookie with a little sugar."
-  - "Bake about 10 min. at 400 (the typed 400 is struck through and 300-350° is handwritten below it)."
+  - "Bake about 10 min. at 300-350°."
   - "Will stay soft for days."
-  - "Store in tin when cool. (handwritten addition)"
+  - "Store in tin when cool."
 handwritten:
   - {text: "½ / 1 / 1 / 1 / ½ / 2 / ½ / ½", what: "green ink numbers written to the right of each typed ingredient line, in order: ½ beside '1 cup Crisco', 1 beside '2 \" Sugar', 1 beside '2 eggs', 1 beside '2 scant tsp. baking soda', ½ beside '1 cup sour milk', 2 beside '4 cups flour', ½ (smeared) beside '1,tsp. salt', ½ beside 'about 1 tsp. (fresh)' lemon juice. Each is half the typed quantity, i.e. a half-batch. The typed quantities are not crossed out."}
   - {text: "400 struck through", what: "the typed oven temperature '400' in 'bake about 10 min. at 400'' is crossed out with a horizontal ink line"}

@@ -18,7 +18,7 @@ steps:
   - "Spray 9 X 13 pan, put in crumbs and bake 25 min. at 350."
   - "Cool completely."
   - "Mix 2 C 4 X sugar, 2 pkg (8 oz) cream cheese; lay over crumbs; let firm."
-  - "3 pkgs inst jello pudding mix (lemon): mix with 4 ½ c milk; pour over [unclear word] [Chill?] mix."
+  - "3 pkgs inst jello pudding mix (lemon): mix with 4 ½ c milk; pour over cheese mix. Chill."
   - "Frost with Cool Whip."
 unsure:
   - {text: "Mix 2 C 4 X sugar", why: "the digit before 'C' has been written over heavily (a correction); read as 2"}

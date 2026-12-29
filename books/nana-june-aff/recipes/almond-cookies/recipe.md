@@ -22,7 +22,7 @@ steps:
   - "Chill at least 2 hours."
   - "Roll teaspoon of dough into 1\" ball."
   - "Flatten with bottom of glass."
-  - "Place almond in (continued from front: Place almond in) center."
+  - "Place almond in center."
   - "Bake 8-10 min. at 375°."
   - "Cool slightly before removing from tray."
 as_written: |

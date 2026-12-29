@@ -6,7 +6,7 @@ year: 1957
 course: cookies
 cuisine: [american]
 tags: []
-oven: "350°, 10-12 minutes (handwritten addition)"
+oven: "350°, 10-12 minutes"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "1", unit: "c.", item: "shortening"}
@@ -20,7 +20,7 @@ ingredients:
   - {qty: "1", unit: "tsp.", item: "vanilla"}
   - {item: "English walnuts", note: "chopped"}
 steps:
-  - "Cream together 1 c. shortening (half butter and half margerine), 1 c. white sugar and 1 c. brown sugar."
+  - "Cream together 1 c. shortening (half butter and half margarine), 1 c. white sugar and 1 c. brown sugar."
   - "Add 2 beaten eggs, 1½ c. flour, 1 tsp. soda and 1 tsp. salt."
   - "Then add 3 cups rolled oats (H.O. or quick), 1 tsp. vanilla and English walnuts (chopped)."
   - "Make 2 rolls, place in refrigerator, slice as wanted and bake on unbuttered sheet."

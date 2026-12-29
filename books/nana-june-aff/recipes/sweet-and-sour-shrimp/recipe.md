@@ -11,20 +11,19 @@ ingredients:
   - {qty: "2", unit: "sm.", item: "onions"}
   - {qty: "1", item: "green pepper"}
   - {qty: "2", unit: "T", item: "cornstarch"}
-  - {qty: "[?½?]", unit: "C", item: "brown sugar"}
-  - {qty: "½", unit: "t.", item: "salt", note: "right-hand column"}
-  - {qty: "1", unit: "T", item: "powdered ginger", note: "right-hand column"}
-  - {qty: "2", unit: "T", item: "soy sauce", note: "right-hand column"}
-  - {qty: "¼", unit: "C", item: "vinegar", note: "right-hand column"}
-  - {qty: "1", item: "large tomato", note: "right-hand column"}
+  - {qty: "½", unit: "C", item: "brown sugar"}
+  - {qty: "½", unit: "t.", item: "salt"}
+  - {qty: "1", unit: "T", item: "powdered ginger"}
+  - {qty: "2", unit: "T", item: "soy sauce"}
+  - {qty: "¼", unit: "C", item: "vinegar"}
+  - {qty: "1", item: "large tomato"}
 steps:
   - "Drain pineapple, reserve syrup."
   - "Heat oil in large skillet."
   - "Saute shrimp until pink; set aside."
-  - "Add onion and pepper to skillet, and (continues on the other side)"
-  - "(continued from front: Add onion and pepper to skillet, and) saute until soft but not brown."
+  - "Add onion and pepper to skillet, and saute until soft but not brown."
   - "Mix cornstarch, sugar, salt and ginger."
-  - "Grad. [gradually] stir in soy sauce, vinegar and fried shrimp."
+  - "Gradually stir in soy sauce, vinegar and fried shrimp."
   - "Pour into skillet and cook until thick."
   - "Add pineapple, tomato and shrimp."
   - "Stir constantly as it comes to a boil."

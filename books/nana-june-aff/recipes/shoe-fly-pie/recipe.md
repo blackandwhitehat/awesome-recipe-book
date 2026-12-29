@@ -3,7 +3,7 @@ title: "Shoe Fly Pie"
 course: pies-desserts
 cuisine: [american]
 tags: []
-yield: "2 pies (divide evenly in 2 pie plates)"
+yield: "2 pies"
 oven: "350°, about 45 minutes"
 source: "handwritten card"
 ingredients:
@@ -14,11 +14,11 @@ ingredients:
   - {qty: "1", unit: "C", item: "dark molasses", note: "Part 2"}
   - {qty: "1", unit: "C", item: "warm water", note: "Part 2"}
   - {qty: "1", unit: "tsp", item: "soda", note: "Part 2"}
-  - {qty: "2", item: "pie plates", note: "named in the method"}
+  - {qty: "2", item: "pie plates"}
 steps:
   - "Part 1: Sift dry ingredients together - add shortening and mix to fine crumbs (set aside)."
-  - "Part 2: Dissolve soda in warm water - beat in molasses - in lg bowl - thoroughly. (continues on the back, p256)"
-  - "(continued from p255) thoroughly molasses (in lg. bowl); divide evenly in 2 pie plates."
+  - "Part 2: Dissolve soda in warm water - beat in molasses - in lg bowl - thoroughly."
+  - "Divide evenly in 2 pie plates."
   - "Sprinkle crumb mixture over top and bake in 350° oven for about 45 minutes."
 unsure:
   - {text: "add shortening", why: "the end of 'shortening' fades into the stained right edge of the card; read from the visible 'shorten' and the ingredient line above"}

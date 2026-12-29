@@ -3,7 +3,7 @@ title: "Red Velvet Cake"
 course: cakes
 cuisine: [american]
 tags: []
-oven: "bake about 30 minutes in 8 inch tins (no oven temperature given)"
+oven: "bake about 30 minutes in 8 inch tins"
 source: "typed card with handwritten notes"
 ingredients:
   - {qty: "½", unit: "cup", item: "Crisco"}
@@ -23,7 +23,7 @@ steps:
   - "Mix: 2¼ cup sifted flour, 1 teas. baking soda, 1 teas. salt."
   - "Add alternately: 1 cup buttermilk, 1 teas. white vinegar, 1 teas. vanilla."
   - "Bake about 30 minutes in 8 inch tins."
-  - "Split layers - ice (handwritten addition; last word uncertain)."
+  - "Split layers - ice."
 handwritten:
   - {text: "Split layers - ice", what: "handwritten in pencil or grey ink at the bottom right, under the typed baking line; seems to say to split the baked layers and ice them"}
 unsure:

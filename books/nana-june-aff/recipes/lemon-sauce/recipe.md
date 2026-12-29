@@ -16,7 +16,7 @@ ingredients:
 steps:
   - "Mix together 2 tbsp cornstarch, 8 tbsp sugar, 6 tbsp cold water, dash of salt."
   - "Then add this to 1 cup boiling water, boil until thick."
-  - "Then add juice of 1 lemon (handwritten: 2 tbsp Realemon juice), 1 tsp butter, ¼ tsp nutmeg."
+  - "Then add juice of 1 lemon (or 2 tbsp Realemon juice), 1 tsp butter, ¼ tsp nutmeg."
   - "Boil together until thick. Serve warm."
 handwritten:
   - {text: "(2 tbsp Realemon juice)", what: "handwritten in blue ink, in parentheses, to the right of the typed line 'juice of 1 lemon'; the word 'juice' is written on a second line beneath 'Realemon'. Gives the bottled-juice equivalent of the lemon."}

@@ -21,7 +21,6 @@ steps:
   - "Add lemon juice and rind."
   - "Mix together sugar, flour and salt and stir into lemon mixture."
   - "Stir in the melted butter, then the milk, and last of all fold in the stiffly beaten whites of eggs."
-  - "(over)"
   - "Pour mixture into baked (?) pie crust."
   - "Set in quick oven (450°) for 8 minutes."
   - "Then reduce heat and continue to bake in moderate (350°) oven about 20 minutes longer or until filling is firm."

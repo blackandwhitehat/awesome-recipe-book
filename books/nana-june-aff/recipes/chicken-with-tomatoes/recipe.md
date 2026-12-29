@@ -7,23 +7,21 @@ tags: []
 oven: "simmer 2 hours"
 source: "handwritten card"
 ingredients:
-  - {item: "chicken", note: "cut into serving pieces; amount not given"}
-  - {item: "sliced onion", note: "amount not given"}
-  - {item: "peppers", note: "amount not given"}
-  - {item: "oil", note: "for sauteing; amount not given"}
+  - {item: "chicken", note: "cut into serving pieces"}
+  - {item: "sliced onion"}
+  - {item: "peppers"}
+  - {item: "oil", note: "for sauteing"}
   - {qty: "a", unit: "clove", item: "garlic"}
-  - {item: "butter", note: "added to pan to brown the chicken; amount not given"}
+  - {item: "butter", note: "added to pan to brown the chicken"}
   - {item: "salt and pepper", note: "sprinkled"}
-  - {item: "mushroom", note: "amount not given"}
-  - {qty: "1", unit: "large can", item: "tomatos"}
-  - {qty: "½", unit: "can", item: "water", note: "written '1/2 can' at the end of this side"}
-  - {item: "water"}
+  - {item: "mushroom"}
+  - {qty: "1", unit: "large can", item: "tomatoes"}
+  - {qty: "½", unit: "can", item: "water"}
 steps:
   - "Cut chicken into serving pieces."
-  - "Brown sliced onion and peppers and saute [in] oil; add a clove of garlic."
+  - "Brown sliced onion and peppers and saute in oil; add a clove of garlic."
   - "Remove veg, add butter to pan, brown chicken lightly, sprinkle salt and pepper."
-  - "Add vegetables plus mushroom with chicken; add 1 large can tomatoes + 1/2 can (continues on the other side)"
-  - "(continued from front: add 1 large can tomatoes + 1/2 can) water, simmer 2 hours."
+  - "Add vegetables plus mushroom with chicken; add 1 large can tomatoes + 1/2 can water, simmer 2 hours."
 handwritten:
   - {text: "veg", what: "small word written above the line with a caret and an arrow, inserted after 'Remove' (i.e. 'Remove veg, add butter to pan'); same blue ink and hand as the rest"}
 unsure:

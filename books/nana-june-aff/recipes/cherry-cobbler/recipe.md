@@ -4,7 +4,7 @@ course: pies-desserts
 cuisine: [american]
 tags: []
 yield: "6 servings"
-oven: "400° (hot oven), 20 to 25 minutes; Bake until brown (the front gives 400°, 20 to 25 minutes)"
+oven: "400° (hot oven), 20 to 25 minutes, until brown"
 source: "clipping"
 ingredients:
   - {qty: "1", unit: "No. 2 can", item: "sour red cherries", note: "2½ cups"}
@@ -23,8 +23,7 @@ ingredients:
 steps:
   - "Before you begin: Start your oven for the correct baking temperature and thoroughly grease a 1½-quart casserole. Have all ingredients at room temperature."
   - "Drain juice from cherries; add water to make one cup."
-  - "Combine sugar, cornstarch + salt (continues on the back)."
-  - "(Combine sugar, cornstarch + salt) in 1 qt saucepan; stir in cherry juice."
+  - "Combine sugar, cornstarch + salt in 1 qt saucepan; stir in cherry juice."
   - "Bring to boil over med. heat; stir + boil 1 minute."
   - "Remove from heat, stir in lemon juice + butter."
   - "Place cherries in casserole, pour in juice."

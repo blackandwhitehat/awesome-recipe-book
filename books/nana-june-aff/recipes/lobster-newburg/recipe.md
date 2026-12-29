@@ -16,8 +16,7 @@ ingredients:
   - {qty: "few grains", item: "pepper"}
   - {qty: "few grains", item: "nutmeg"}
 steps:
-  - "Cook lobster in butter or m. [margarine] 2 minutes, sprinkle with (continues on other side)"
-  - "(continued from front: sprinkle with) flour, stir well; add sherry slowly, cook 2 or 3 min. longer."
+  - "Cook lobster in butter or margarine 2 minutes, sprinkle with flour, stir well; add sherry slowly, cook 2 or 3 min. longer."
   - "Combine egg yolks and cream, add slowly to lobster, stirring constantly."
   - "Reduce heat and place over hot water, stir until thickened."
   - "Add salt, cayenne and nutmeg."

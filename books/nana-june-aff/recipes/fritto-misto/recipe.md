@@ -13,7 +13,7 @@ ingredients:
   - {qty: "¼", unit: "t.", item: "salt"}
   - {qty: "3", unit: "T.", item: "olive oil"}
   - {qty: "¾", unit: "C", item: "lukewarm water"}
-  - {item: "seafood", note: "kind and amount not given; also called 'fish' in the last line"}
+  - {item: "seafood"}
   - {item: "salt", note: "to sprinkle lightly on the seafood"}
   - {qty: "1", item: "egg white", note: "stiffly beaten"}
   - {item: "oil", note: "for frying"}
