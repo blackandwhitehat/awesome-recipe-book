@@ -244,7 +244,7 @@ ${part.ingredients.length ? `<ul class="ings">${part.ingredients.map((x) => fmtI
 ${part.steps.length ? `<ol class="steps">${part.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>` : '<p class="no-steps">The card lists ingredients only. It gives no method.</p>'}`).join('\n');
   const facts = [r.oven ? `<div><dt>Oven and time</dt><dd>${esc(r.oven)}</dd></div>` : '', r.time ? `<div><dt>Time</dt><dd>${esc(r.time)}</dd></div>` : '', r.yield ? `<div><dt>Makes</dt><dd>${esc(r.yield)}</dd></div>` : ''].join('');
   const tags = [`<a class="tag" href="/recipes/#${r.course}">${esc(courseName[r.course])}</a>`, ...r.cuisine.map((c) => `<a class="tag" href="${tagUrl('cuisine', c)}">${esc(cuisineName(c))}</a>`), ...r.mains.map((t) => `<a class="tag tag-ing" href="${tagUrl('ingredient', t)}">${esc(t)}</a>`), ...r.tags.map((t) => `<a class="tag" href="${tagUrl('tag', t)}">${esc(t)}</a>`)].join('');
-  const pen = r.handwritten.length ? `<section class="pen"><h3>Written on the card by hand</h3><ul>${r.handwritten.map((a) => `<li><span class="pen-text">${esc(a.text)}</span><span class="pen-what">${esc(a.what)}</span></li>`).join('')}</ul></section>` : '';
+  // Notes about the card itself (handwritten:, unsure:, as_written:) stay in the recipe file and are not shown: the page is the recipe and the photograph.
   // Doubtful readings stay in the recipe file (unsure:) for the family to settle; they are not shown on the page.
   const listData = { id: r.id, title: r.title, url: r.url, items: r.ingredients.map((x) => ({ t: [x.qty, x.unit, x.item].filter(Boolean).join(' '), q: [x.qty, x.unit].filter(Boolean).join(' '), k: x.key, n: x.item })) };
   const ld = { '@context': 'https://schema.org', '@type': 'Recipe', name: r.title, author: r.from ? { '@type': 'Person', name: r.from } : undefined, recipeCategory: courseName[r.course], recipeCuisine: r.cuisine.map(cuisineName).join(', ') || undefined, keywords: [...r.mains, ...r.tags].join(', ') || undefined, recipeIngredient: r.ingredients.map((x) => [x.qty, x.unit, x.item].filter(Boolean).join(' ')), recipeInstructions: r.steps.map((s) => ({ '@type': 'HowToStep', text: s })), recipeYield: r.yield || undefined, image: abs(cover(r)) || undefined };
@@ -256,7 +256,6 @@ ${part.steps.length ? `<ol class="steps">${part.steps.map((s) => `<li>${esc(s)}<
 <nav class="crumbs"><a href="/books/${b.dir}/">${esc(b.title)}</a><span>›</span><a href="/recipes/#${r.course}">${esc(courseName[r.course])}</a></nav>
 <header class="r-head">
   <h1>${esc(r.title)}</h1>
-  ${r.titleSupplied ? '<p class="r-supplied">The card has no title. This one describes what it makes.</p>' : ''}
   ${r.attribution ? `<p class="r-who">${esc(r.attribution)}</p>` : ''}
   <p class="r-meta">${esc(meta)}${r.from ? ` · <a href="${tagUrl('from', r.from)}">more from ${esc(r.from)}</a>` : ''}</p>
   <p class="r-tags">${tags}</p>
@@ -283,9 +282,7 @@ ${part.steps.length ? `<ol class="steps">${part.steps.map((s) => `<li>${esc(s)}<
       <button class="btn btn-small btn-ghost-dark" onclick="window.print()">Print</button>
       <p class="r-added" id="added" aria-live="polite"></p>
     </div>
-    ${pen}
     ${r.story ? `<section class="story"><h3>About this recipe</h3>${r.story.split(/\n{2,}/).map((p) => `<p>${esc(p)}</p>`).join('')}</section>` : ''}
-    ${r.asWritten ? `<details class="verbatim"><summary>Exactly as written on the card</summary><pre>${esc(r.asWritten)}</pre></details>` : ''}
     <p class="fix"><a href="https://github.com/${site.repo}/edit/main/books/${r.book}/${r.file}" rel="noopener">Spot a mistake? Correct this recipe</a></p>
   </section>
 </div>
