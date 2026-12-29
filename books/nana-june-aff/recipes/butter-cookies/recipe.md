@@ -34,4 +34,7 @@ as_written: |
   Combine butter & sugar, add egg & mix.  Add
   dry ingredients.  Add vanilla.  Bake 400'
   oven for 6 minutes.   Refrigerate [handwritten, blue ink]
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

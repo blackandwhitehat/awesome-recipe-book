@@ -32,4 +32,8 @@ as_written: |2
     spread 6 oz choc chips on top -
   let melt - then spread out
   sprinkle with ground nuts
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
+  card-3.webp: "Card 3"
 ---

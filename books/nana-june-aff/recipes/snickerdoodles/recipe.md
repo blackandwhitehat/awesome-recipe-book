@@ -39,4 +39,7 @@ as_written: |
                                  2 tsp. cinnamon
   Place sbout 2 inches apart on ungreased baking
   sheet; bake about 10 minutes till light brown.
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

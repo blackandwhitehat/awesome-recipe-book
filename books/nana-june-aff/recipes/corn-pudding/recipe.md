@@ -36,4 +36,7 @@ as_written: |
   dish - spread around - add rest to mixture
   Add 1 can [?crushed?] corn + mix well
     Bake 45 min in 375 oven until done
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

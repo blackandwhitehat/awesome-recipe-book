@@ -37,4 +37,7 @@ as_written: |
   overnight.  Bake in
   350 oven 30 min.
   Turn out immediately
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

@@ -41,4 +41,7 @@ as_written: |
   slow oven (300') 1 hour.
   Makes 2 large or 3 small pies.
   Sprinkle a little cinnamon over top for color.
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

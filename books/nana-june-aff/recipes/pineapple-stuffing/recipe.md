@@ -30,4 +30,7 @@ as_written: |
   add eggs one at a time - Beat well
   Fold in pineapple and bread in mixture
   bake 350   45 minutes - to 1 hr.
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

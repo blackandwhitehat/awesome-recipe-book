@@ -53,4 +53,9 @@ as_written: |
 
                       Run tip of knife thru top to form
   Thick batter.       ridge which will develope when baked
+captions:
+  card-1.webp: "Card 1, front"
+  card-2.webp: "Card 1, back"
+  card-3.webp: "Card 2, front"
+  card-4.webp: "Card 2, back"
 ---

@@ -27,4 +27,7 @@ as_written: |2
 
      ALTERNATE CAKE, YOGURT, COOL WHIP & SLICED FRUIT
      THREE TIMES ENDING WITH THE FRUIT.
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

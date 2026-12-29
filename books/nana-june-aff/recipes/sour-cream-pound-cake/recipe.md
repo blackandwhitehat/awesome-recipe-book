@@ -35,4 +35,7 @@ as_written: |
   & beat well.  Add flour, then sour cream
   & vanilla.  Add baking soda.  Bake 325' about
   an hour.   Use Turks head pan.
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---

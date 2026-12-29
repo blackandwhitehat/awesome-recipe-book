@@ -235,7 +235,7 @@ const fmtIng = (x, i) => `<li><label><input type="checkbox" class="ing-check" da
 for (const b of books) b.recipes.forEach((r, idx) => {
   const prev = b.recipes[(idx - 1 + b.recipes.length) % b.recipes.length];
   const next = b.recipes[(idx + 1) % b.recipes.length];
-  const sideName = (i) => (i === 0 ? 'Front' : r.cards.length > 2 ? `Side ${i + 1}` : 'Back');
+  const sideName = (i) => r.cards[i].caption || (i === 0 ? 'Front' : r.cards.length > 2 ? `Side ${i + 1}` : 'Back');   // a caption names a card when the recipe has more than one card
   const sides = r.cards.map((p, i) => `<figure class="side${i === 0 ? ' is-on' : ''}" data-side="${i}"><a href="${img(r, i)}" target="_blank" rel="noopener"><img ${i ? 'loading="lazy"' : ''} src="${img(r, i)}" alt="${sideName(i)} of the original recipe card for ${esc(r.title)}"></a></figure>`).join('\n');
   const tabs = r.cards.length > 1 ? `<div class="side-tabs" role="tablist">${r.cards.map((p, i) => `<button role="tab" class="side-tab${i === 0 ? ' is-on' : ''}" data-show="${i}">${sideName(i)}</button>`).join('')}</div>` : '';
   let n = 0;

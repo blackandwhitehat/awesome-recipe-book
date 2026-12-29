@@ -35,4 +35,7 @@ as_written: |2
     cover with crumbs  Bake in oven 425
      For ½ hour
   lemon juice is optinal
+captions:
+  card-1.webp: "Card 1"
+  card-2.webp: "Card 2"
 ---
