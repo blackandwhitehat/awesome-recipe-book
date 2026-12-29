@@ -1,37 +1,35 @@
 ---
-title: "Waverly Crackers"
+title: "Waverly Cracker Cookies"
 course: cookies
 cuisine: [american]
 tags: []
 oven: "350°, 10-12 min"
 source: "handwritten card"
 ingredients:
-  - {item: "Waverly crackers", note: "laid in a foil-lined 9x13 pan"}
-  - {qty: "¼", unit: "LB", item: "butter", note: "bracketed with the sugar: boil for 2 min"}
-  - {qty: "½", unit: "C", item: "sugar", note: "bracketed with the butter: boil for 2 min"}
-  - {qty: "6", unit: "OZ", item: "choc chips", note: "reading of 'CHOC CHIPS' is uncertain (written across a fold)"}
+  - {item: "Waverly crackers", note: "enough to cover a 9 x 13 pan"}
+  - {qty: "¼", unit: "lb", item: "butter"}
+  - {qty: "½", unit: "c", item: "sugar"}
+  - {qty: "6", unit: "oz", item: "choc chips"}
+  - {item: "ground nuts", note: "to sprinkle"}
 steps:
-  - "Line 9x13 pan with foil."
+  - "9 x 13 pan lined with foil."
   - "Lay Waverly crackers in pan."
-  - "¼ lb butter and ½ C sugar: boil for 2 min."
-  - "Spread syrup over crackers."
-  - "Bake at 350°, 10-12 min."
-  - "Spread 6 oz choc chips, let melt and spread."
+  - "Boil ¼ lb butter and ½ c sugar for 2 min."
+  - "Spread over crackers."
+  - "Bake in 350° oven 10-12 min."
+  - "Spread 6 oz choc chips on top, let melt, then spread out."
+  - "Sprinkle with ground nuts."
 unsure:
-  - {text: "CHOC CHIPS", why: "this line is written directly across a horizontal fold in the paper and the tops of the letters are distorted; '6 OZ' is clear, 'CHOC CHIPS' is the best reading"}
-  - {text: "WAVERLY", why: "hasty block capitals in pencil; reads as WAVERLY in both the title and the second line, but the letters are loosely formed"}
-  - {text: "c̄ (in 'PAN c̄ FOIL')", why: "a 'c' with a bar over it, the handwritten shorthand for 'with'"}
-as_written: |
-  WAVERLY CRACKERS [underlined]
-
-  - LINE 9X13 PAN c̄ FOIL
-  - LAY WAVERLY CRACKERS IN PAN
-
-  -   ¼ LB BUTTER  }  BOIL FOR
-      ½ C SUGAR    }   2 MIN
-
-  - SPREAD SYRUP OVER CRACKERS
-  - BAKE AT 350°, 10-12 MIN
-  - SPREAD 6 OZ [?CHOC CHIPS?],
-     LET MELT & SPREAD
+  - {text: "¼ lb butter", why: "on the original the fraction reads 1 over an open-topped 4 (clearly different from the 2 in '½ c sugar' below it) and the unit is a cramped 'lb'; read as ¼ lb"}
+as_written: |2
+            Waverly Crackers (cookies)
+       9 x 13 pan lined with foil
+  lay Waverly crackers in pan
+     ¼ lb butter  }  boil for 2 min
+      ½ c sugar   }
+  spread over crackers
+    Bake in 350° oven  10-12 min
+    spread 6 oz choc chips on top -
+  let melt - then spread out
+  sprinkle with ground nuts
 ---

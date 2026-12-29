@@ -3,7 +3,7 @@ title: "Cinnamon Refrigerator Cookies"
 course: cookies
 cuisine: [american]
 tags: []
-oven: "12-15 min. (no oven temperature given on either side)"
+oven: "12-15 min."
 source: "typed card"
 ingredients:
   - {qty: "2¼", unit: "C", item: "flour"}

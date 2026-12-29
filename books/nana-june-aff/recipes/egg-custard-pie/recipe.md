@@ -5,7 +5,7 @@ attribution: "Mother M."   # as written on the card
 course: pies-desserts
 cuisine: [american]
 tags: []
-oven: "Bake slowly (no temperature or time given)"
+oven: "Bake slowly"
 source: "typed card"
 ingredients:
   - {item: "short crust", note: "to line pie tin; bake slightly if desired"}

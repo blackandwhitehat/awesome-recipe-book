@@ -4,7 +4,7 @@ attribution: "Roberta"   # as written on the card
 course: cookies
 cuisine: [american]
 tags: []
-oven: "350° (no time given)"
+oven: "350°"
 source: "handwritten card"
 ingredients:
   - {qty: "¾", unit: "C", item: "oleo", note: "mix together"}

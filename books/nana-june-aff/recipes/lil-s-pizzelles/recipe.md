@@ -5,7 +5,7 @@ attribution: "Lil's"   # as written on the card
 course: cookies
 cuisine: [american]
 tags: []
-oven: "let stand 1 hr. before cooking (no iron time given)"
+oven: "let stand 1 hr. before cooking"
 source: "handwritten card"
 ingredients:
   - {qty: "6", item: "eggs", note: "room temp."}

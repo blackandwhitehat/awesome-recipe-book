@@ -3,7 +3,7 @@ title: "Tapioca"
 course: puddings
 cuisine: [american]
 tags: []
-oven: "bake at 350 (no time given)"
+oven: "bake at 350"
 source: "typed card"
 ingredients:
   - {qty: "½", unit: "C", item: "tapocia", note: "soaked overnight"}

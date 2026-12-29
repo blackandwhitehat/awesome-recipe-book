@@ -1,5 +1,5 @@
 ---
-title: "Apple Brown Betty (handwritten)"
+title: "Apple Brown Betty with Bran and Honey"
 course: puddings
 cuisine: [american]
 tags: []

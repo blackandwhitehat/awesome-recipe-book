@@ -3,7 +3,7 @@ title: "Milkless, Eggless Butterless Cake"
 course: cakes
 cuisine: [american]
 tags: []
-oven: "slow oven (no temperature or time given)"
+oven: "slow oven"
 source: "typed card"
 ingredients:
   - {qty: "⅓", unit: "c.", item: "lard or substitute"}

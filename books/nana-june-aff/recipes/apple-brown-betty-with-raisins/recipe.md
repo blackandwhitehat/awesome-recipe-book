@@ -1,5 +1,5 @@
 ---
-title: "Apple Brown Betty (newspaper clipping)"
+title: "Apple Brown Betty with Raisins"
 course: pies-desserts
 cuisine: [american]
 tags: []

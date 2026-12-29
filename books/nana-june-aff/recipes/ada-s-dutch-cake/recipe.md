@@ -1,5 +1,5 @@
 ---
-title: "Dutch Cake (Ada)"
+title: "Ada's Dutch Cake"
 from: "Ada"
 attribution: "ADA"   # as written on the card
 course: cakes

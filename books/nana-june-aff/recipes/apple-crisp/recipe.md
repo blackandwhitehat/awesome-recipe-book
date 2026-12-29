@@ -1,35 +1,38 @@
 ---
-title: "Apple Crisp"
+title: "Nana's Apple Crisp"
+attribution: "Nana"   # as written on the card
 course: pies-desserts
 cuisine: [american]
 tags: []
 oven: "425, ½ hour"
-source: "typed card"
+source: "handwritten card"
 ingredients:
-  - {qty: "1", unit: "cup", item: "sugar"}
-  - {qty: "¾", unit: "c.", item: "flour"}
-  - {qty: "1", unit: "stick", item: "oleo"}
-  - {item: "cin.", note: "cinnamon"}
-  - {item: "apples", note: "cut up"}
-  - {qty: "¼", unit: "cup", item: "water", note: "'little water', poured over the apples"}
-  - {item: "lemon", note: "'little lemon' over apples"}
+  - {qty: "1", unit: "C", item: "sugar", note: "for the crumbs"}
+  - {qty: "¾", unit: "c", item: "flour", note: "for the crumbs"}
+  - {qty: "1", unit: "stick", item: "oleo", note: "for the crumbs"}
+  - {item: "cinnamon", note: "no amount given"}
+  - {qty: "4 - 5", item: "apples", note: "about; cut in slices"}
+  - {qty: "¼", unit: "c", item: "water"}
+  - {item: "lemon juice", note: "a little; optional"}
 steps:
-  - "Cut apples up, pour little water (¼ cup) and little lemon over apples."
-  - "Put apples in baking dish and put crumbs over apples."
-  - "Bake in oven at 425 for ½ hour."
+  - "Mix 1 C sugar, ¾ c flour, 1 stick of oleo and cinnamon well until crumbs."
+  - "Cut about 4 - 5 apples in slices and put in baking dish."
+  - "Pour ¼ c water and a little lemon juice over apples."
+  - "Cover with crumbs."
+  - "Bake in oven 425 for ½ hour."
+  - "Lemon juice is optional."
 unsure:
-  - {text: "3-4 c. flour", why: "typed as '3-4 c.';"}
-  - {text: "ut apples up", why: "the first letter is hidden under the edge of the printed stove illustration; read as 'Cut apples up'"}
+  - {text: "4 - 5 apples", why: "the 5 is clear; the first digit is a loose open-topped figure with a short stroke at the upper left, read as 4 (the same open form as the 4 in '¾' and '¼'); a 7 is unlikely for '7 - 5'"}
+  - {text: "optinal", why: "the last word looks spelled 'optinal' (no separate o before the n); it means optional"}
 as_written: |2
-  Here's what's cookin'  APPLE CRISP          Serves
-  Recipe from the kitchen of
-     1 cup sugar
-    3-4 c. flour
-     1 stick oleo and cin.
+            Apple Crisp   (Nana)
 
-   ut apples up, pour little water (¼ cup)
-     and little lemon over apples.
-     Put apples in baking dish and put
-  crumbs over apples.  Bake in oven at 425
-  for ½ hour.
+   1 C sugar  ¾ c Flour      } mix well
+   1 stick of oleo + cinnamon } until crumbs
+  cut about 4 - 5 apples in slices
+  put in baking dish  pour ¼ c water an
+    a little lemon juice over apples
+    cover with crumbs  Bake in oven 425
+     For ½ hour
+  lemon juice is optinal
 ---

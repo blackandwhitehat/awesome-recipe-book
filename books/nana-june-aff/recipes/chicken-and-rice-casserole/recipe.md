@@ -3,7 +3,7 @@ title: "Chicken and Rice Casserole"
 course: poultry
 cuisine: [american]
 tags: []
-oven: "cover and bake about 1½ hours or until chicken is cooked (no oven temperature given)"
+oven: "cover and bake about 1½ hours or until chicken is cooked"
 source: "typed card"
 ingredients:
   - {qty: "1", unit: "cup", item: "minute rice"}

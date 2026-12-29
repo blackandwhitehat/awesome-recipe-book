@@ -1,5 +1,5 @@
 ---
-title: "Corn Fritters (second card)"
+title: "Quick Corn Fritters"
 course: vegetables-sides
 cuisine: [american]
 tags: []

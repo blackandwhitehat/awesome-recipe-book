@@ -1,5 +1,5 @@
 ---
-title: "Hard Sauce (second card)"
+title: "Hard Sauce with Rum or Brandy"
 course: sauces-dressings
 cuisine: [american]
 tags: []

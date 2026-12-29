@@ -1,5 +1,5 @@
 ---
-title: "Rice Pudding (pencil sheet)"
+title: "Rice Pudding"
 course: puddings
 cuisine: [american]
 tags: []

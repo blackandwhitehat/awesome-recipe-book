@@ -6,7 +6,7 @@ year: 1967
 course: cookies
 cuisine: [american]
 tags: []
-oven: "bake about 10 minutes till light brown (no oven temperature given)"
+oven: "350°, about 10 minutes till light brown"
 source: "typed card"
 ingredients:
   - {qty: "1", unit: "cup", item: "soft shortening"}

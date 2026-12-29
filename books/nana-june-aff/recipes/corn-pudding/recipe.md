@@ -14,7 +14,7 @@ ingredients:
   - {qty: "2", item: "lg eggs"}
   - {qty: "¾", unit: "c", item: "milk"}
   - {qty: "½", unit: "stick", item: "oleo or butter"}
-  - {qty: "1", unit: "can", item: "crushed corn"}
+  - {qty: "1", unit: "can", item: "cream corn or crushed corn"}
 steps:
   - "¼ c flour, ¼ c sugar, ½ tsp salt, 2 lg eggs: beat well."
   - "Add ¾ c milk slowly."

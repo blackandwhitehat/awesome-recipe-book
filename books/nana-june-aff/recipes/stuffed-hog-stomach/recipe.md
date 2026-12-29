@@ -5,7 +5,7 @@ attribution: "Mother M."   # as written on the card
 course: meat
 cuisine: [pennsylvania-dutch]
 tags: []
-oven: "Brown in oven until crisp all over (no temperature given)"
+oven: "Brown in oven until crisp all over"
 source: "typed card"
 ingredients:
   - {qty: "1", item: "fresh Hog Stomach", note: "from butcher (cleaned)"}
