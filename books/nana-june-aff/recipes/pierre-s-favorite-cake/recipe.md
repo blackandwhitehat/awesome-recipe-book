@@ -18,7 +18,7 @@ ingredients:
   - {qty: "1½", unit: "tsp", item: "vanilla"}
 steps:
   - "Sift flour, sugar, baking powder, salt into mixing bowl."
-  - "Drop in Spry; add 2-3 milk, then flavoring, beat 2 min on low speed."
+  - "Drop in Spry; add ⅔ of the milk, then flavoring, beat 2 min on low speed."
   - "Add eggs and remaining milk; beat for 2 minutes."
   - "Bake 25-30 min in 375 oven."
 unsure:
