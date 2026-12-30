@@ -1,5 +1,6 @@
 ---
 title: "Chocolate Chip Cookies"
+from: "Carol Aff"
 course: cookies
 cuisine: [american]
 tags: []

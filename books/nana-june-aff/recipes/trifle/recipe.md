@@ -1,5 +1,6 @@
 ---
 title: "Trifle"
+from: "Carol Aff"
 course: pies-desserts
 cuisine: [american]
 tags: []
